@@ -1,0 +1,181 @@
+<p align="center">
+  <img src="docs/images/banner.png" alt="AVERELLE VR — Enhance · Control · Explore" width="100%">
+</p>
+
+<p align="center">
+  <b>A SteamVR companion that makes your time in virtual reality more comfortable and more fun.</b><br>
+  Move and rotate the world, bring your desktop into VR, check your wrist, play sounds into your mic and more.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-7B5CFF?style=for-the-badge" alt="Windows 10 / 11 x64">
+  <img src="https://img.shields.io/badge/SteamVR-required-7B5CFF?style=for-the-badge&logo=steam&logoColor=white" alt="SteamVR required">
+  <img src="https://img.shields.io/badge/UI-English%20%7C%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-7B5CFF?style=for-the-badge" alt="English and Russian UI">
+</p>
+
+<p align="center">
+  <a href="https://github.com/waifuNET/AverelleVR/releases"><b>⬇️ Download</b></a> ·
+  <a href="#-features">Features</a> ·
+  <a href="#-quick-start">Quick start</a> ·
+  <a href="https://github.com/waifuNET/AverelleVR/issues">Report a problem</a>
+</p>
+
+<p align="center">
+  <img src="docs/images/home.png" alt="AVERELLE VR home screen" width="92%">
+</p>
+
+> [!NOTE]
+> The first public build is not out yet. It will appear on the [Releases](https://github.com/waifuNET/AverelleVR/releases) page.
+
+---
+
+## ✨ Features
+
+| Area | What you get |
+|---|---|
+| 🌍 **Space** | World rotation, MKS mode, dragging, turning, offsets and gravity |
+| 🚧 **Bounds** | Play area look, wall warnings, auto turn and cable detangling |
+| 🖥️ **Overlays** | Desktop windows in VR and a wrist panel |
+| 🎮 **Controllers** | Smart binds with your own button combos |
+| 🔊 **Audio** | Mic control, push-to-talk, media keys and device switching |
+| 🎵 **Soundpad** | Sounds for you and into your mic, with a VR panel |
+| 💬 **OSC** | VRChat chatbox with music, lyrics, heart rate and PC stats |
+| ⚙️ **SteamVR** | Video and system settings, statistics and profiles |
+
+One interface, two places: the **same panel** opens in a desktop window and in the SteamVR dashboard.
+
+---
+
+## 🌍 Move through any world
+
+<p align="center">
+  <img src="docs/images/space.png" alt="Space overview" width="92%">
+</p>
+
+- **World rotation** — grab the world and turn it with your hand: around one axis or freely, even upside down.
+- **MKS mode** — zero-gravity movement. Hold the grips and push off with your hands.
+- **Dragging and turning** — pull yourself around; snap, smooth and hand-driven turns.
+- **Offsets and gravity** — adjust height and floor, fall, or throw yourself.
+- **6DOF through SteamVR** — tilt without a driver when your SteamVR supports it. An optional AVERELLE VR driver is the fallback.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/roll.png" alt="World rotation settings"></td>
+    <td width="50%"><img src="docs/images/swim.png" alt="MKS mode settings"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>World rotation</b></sub></td>
+    <td align="center"><sub><b>MKS mode</b></sub></td>
+  </tr>
+</table>
+
+---
+
+## ⌚ Everything on your wrist
+
+Glance at your wrist like at a watch. No button needed.
+
+<p align="center">
+  <img src="docs/images/wrist-panels.png" alt="Wrist panel: clock and batteries, performance, music, quick actions" width="75%">
+</p>
+
+- **Clock and battery** — headset and controllers, with estimated time left.
+- **Performance** — FPS, GPU frame time, reprojection, CPU and memory.
+- **Music** — whatever is playing in Windows, with playback and volume controls.
+- **Quick actions** — customizable tiles for features that don't need their own button.
+
+<p align="center">
+  <img src="docs/images/wrist.png" alt="Wrist panel settings" width="92%">
+</p>
+
+---
+
+## 🖥️ Your desktop inside VR
+
+- Put any **monitor or app window** into your headset.
+- Leave it in the room or the game world, make it follow you, or pin it to a hand or your view.
+- Use the laser as a **mouse** and type with the SteamVR **keyboard**.
+- Adjust size, opacity, brightness, curvature and frame rate.
+
+---
+
+## 🎵 Soundpad
+
+Play sounds for yourself and for others — from the desktop, with hotkeys, or from a panel in VR.
+
+<p align="center">
+  <img src="docs/images/soundpad.png" alt="Soundpad board" width="92%">
+</p>
+
+<p align="center">
+  <img src="docs/images/soundpad-vr.png" alt="Soundpad panel in VR" width="65%">
+</p>
+
+- Colorful buttons with icons, per-sound volume, looping and hotkeys.
+- Mix your **voice and sounds**, with an equalizer and a compressor.
+- To let others hear the sounds, install [VB-Audio Virtual Cable](https://vb-audio.com/Cable/).
+
+---
+
+## ⚙️ SteamVR at hand
+
+<p align="center">
+  <img src="docs/images/steamvr.png" alt="SteamVR status page" width="92%">
+</p>
+
+- **Video** — render resolution, motion smoothing, reprojection, dimming and color.
+- **System** — performance graph, do not disturb and other SteamVR switches.
+- **Statistics** — distance, turns, hand speed and frame stats.
+- **Profiles** — save and restore offsets, bounds, video and audio settings.
+
+<details>
+<summary><b>🧰 And more</b></summary>
+<br>
+
+- **Smart binds** — double taps, long presses and AND/OR combos.
+- **Utilities** — keyboard shortcuts, alarm and timer.
+- **Audio extras** — audio mirror and proximity-sensor mute.
+- **Fake lag** — makes hands and trackers jerk like on a bad ping (needs the driver).
+- **OSC links** — avatar parameters, incoming data and forwarding to other devices.
+
+</details>
+
+---
+
+## 🚀 Quick start
+
+1. Download the latest build from [Releases](https://github.com/waifuNET/AverelleVR/releases) and unpack it.
+2. Run `AverelleVR.exe`. If SteamVR is not running yet, the app waits for it.
+3. Start SteamVR and open **AVERELLE VR** in the dashboard.
+4. Assign the buttons you need in **SteamVR → Controller Bindings**.
+
+> [!IMPORTANT]
+> Movement and feature buttons are **not bound by default**, so they never get in the way of your games.
+
+| Key | Action |
+|:---:|---|
+| <kbd>F8</kbd> | Self-test |
+| <kbd>F9</kbd> | Grab (world rotation and MKS mode) |
+| <kbd>F10</kbd> | Reset position |
+
+**Requirements:** Windows 10/11 x64 and SteamVR. No .NET installation needed.
+
+---
+
+## ⚠️ Safety
+
+AVERELLE VR moves the virtual world around you, which can cause motion sickness, dizziness or disorientation.
+Play in a safe area, take breaks and stop if you feel unwell. You are responsible for following the rules of the
+games and services where you use it.
+
+---
+
+## 📄 License
+
+AVERELLE VR is proprietary software. © 2026 WaifNET. All rights reserved.
+Its source code is not published here. Use of the app is covered by the [End User License Agreement](EULA.txt).
+Third-party components are listed in [Third-Party Notices](THIRD-PARTY-NOTICES.txt).
+
+<p align="center">
+  <sub>made by <a href="https://vrchat.com/home/user/usr_63489efb-b44e-4709-a8bf-3cf8b935778b">@WaifNET</a></sub>
+</p>

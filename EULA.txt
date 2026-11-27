@@ -1,0 +1,158 @@
+AVERELLE VR — ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕ С КОНЕЧНЫМ ПОЛЬЗОВАТЕЛЕМ (EULA)
+(English version below)
+
+Правообладатель: WaifNET (https://vrchat.com/home/user/usr_63489efb-b44e-4709-a8bf-3cf8b935778b)
+
+Устанавливая, копируя или используя AVERELLE VR (далее «Программа»), вы
+соглашаетесь с условиями этого соглашения. Если вы не согласны — не
+устанавливайте и не используйте Программу.
+
+1. ЛИЦЕНЗИЯ
+   Правообладатель предоставляет вам личное, неисключительное,
+   непередаваемое право использовать Программу на своих компьютерах в
+   некоммерческих личных целях. Программа не продаётся, а лицензируется:
+   вы получаете право пользования, а не право собственности.
+
+2. ЗАПРЕЩЕНО
+   Без письменного разрешения правообладателя запрещено:
+   а) копировать, распространять, публиковать, продавать, перепродавать,
+      сдавать в аренду, сублицензировать или иным образом передавать
+      Программу или её части третьим лицам;
+   б) декомпилировать, дизассемблировать, проводить обратную разработку
+      (реверс-инжиниринг) Программы или пытаться получить её исходный код —
+      кроме случаев, когда это прямо разрешено применимым законом
+      несмотря на данный запрет, и только в разрешённых законом пределах;
+   в) изменять Программу, создавать на её основе производные произведения,
+      использовать её код, интерфейс, изображения или тексты в других
+      продуктах;
+   г) удалять или изменять сведения об авторстве, товарные знаки и
+      уведомления о правах (включая надпись «made by @WaifNET»);
+   д) обходить или отключать технические средства защиты и проверки
+      лицензии, если они есть.
+
+3. ПРАВА НА ПРОГРАММУ
+   Все права на Программу, включая исключительное право на код, интерфейс,
+   изображения, название AVERELLE VR и логотип, принадлежат правообладателю.
+   Все права, прямо не предоставленные этим соглашением, сохраняются за
+   правообладателем.
+
+4. СТОРОННИЕ КОМПОНЕНТЫ
+   Программа содержит сторонние компоненты, которые распространяются на
+   своих условиях (см. THIRD-PARTY-NOTICES.txt). На эти компоненты
+   распространяются их собственные лицензии.
+
+5. БЕЗОПАСНОСТЬ И ИСПОЛЬЗОВАНИЕ VR
+   Программа меняет движение и положение пространства в виртуальной
+   реальности (вращение мира, перемещение, наклон, имитация задержек и т.п.)
+   и может вызывать укачивание, головокружение, тошноту и потерю
+   ориентации. Используйте её на свой риск, в безопасном месте, делайте
+   перерывы и прекращайте использование при плохом самочувствии.
+   Программа устанавливает драйвер SteamVR и меняет настройки SteamVR;
+   обновления SteamVR, игр или античитов могут привести к несовместимости.
+   Вы сами отвечаете за соблюдение правил игр и сервисов, в которых
+   используете Программу.
+
+6. ОТКАЗ ОТ ГАРАНТИЙ
+   Программа предоставляется «КАК ЕСТЬ», без каких-либо гарантий, явных или
+   подразумеваемых, включая гарантии пригодности для определённой цели,
+   бесперебойной работы и отсутствия ошибок, в максимальной степени,
+   допускаемой применимым законом.
+
+7. ОГРАНИЧЕНИЕ ОТВЕТСТВЕННОСТИ
+   В максимальной степени, допускаемой применимым законом, правообладатель
+   не несёт ответственности за любой прямой или косвенный ущерб, включая
+   травмы при использовании VR, потерю данных, блокировки аккаунтов в играх
+   и сервисах, сбои оборудования или программ, возникшие в связи с
+   использованием или невозможностью использования Программы. Если
+   ответственность не может быть исключена, она ограничена суммой,
+   фактически уплаченной вами за Программу.
+
+8. ПРЕКРАЩЕНИЕ
+   Лицензия прекращается автоматически при нарушении вами любого условия
+   этого соглашения. После прекращения вы обязаны прекратить использование
+   Программы и удалить все её копии.
+
+9. ОБНОВЛЕНИЯ И ИЗМЕНЕНИЯ
+   Правообладатель может выпускать обновления и изменять это соглашение.
+   На обновления распространяется версия соглашения, приложенная к ним.
+
+10. ПРОЧЕЕ
+   Если какое-либо условие соглашения будет признано недействительным,
+   остальные условия сохраняют силу. При расхождении русского и английского
+   текстов преимущество имеет русский текст.
+
+===============================================================================
+
+AVERELLE VR — END USER LICENSE AGREEMENT (EULA)
+
+Licensor: WaifNET (https://vrchat.com/home/user/usr_63489efb-b44e-4709-a8bf-3cf8b935778b)
+
+By installing, copying or using AVERELLE VR (the "Software") you agree to the
+terms of this agreement. If you do not agree, do not install or use the
+Software.
+
+1. LICENSE
+   The licensor grants you a personal, non-exclusive, non-transferable
+   license to use the Software on your own computers for personal,
+   non-commercial purposes. The Software is licensed, not sold: you receive
+   a right of use, not ownership.
+
+2. RESTRICTIONS
+   Without the licensor's written permission you may not:
+   a) copy, distribute, publish, sell, resell, rent, lease, sublicense or
+      otherwise transfer the Software or any part of it to third parties;
+   b) decompile, disassemble, reverse engineer the Software or attempt to
+      derive its source code, except where and only to the extent that
+      applicable law expressly permits it notwithstanding this restriction;
+   c) modify the Software, create derivative works based on it, or use its
+      code, interface, images or texts in other products;
+   d) remove or alter authorship information, trademarks or rights notices
+      (including the "made by @WaifNET" credit);
+   e) circumvent or disable technical protection or license checks, if any.
+
+3. OWNERSHIP
+   All rights in the Software, including the code, interface, images, the
+   AVERELLE VR name and logo, belong to the licensor. All rights not
+   expressly granted in this agreement are reserved.
+
+4. THIRD-PARTY COMPONENTS
+   The Software contains third-party components distributed under their own
+   terms (see THIRD-PARTY-NOTICES.txt). Those components are governed by
+   their own licenses.
+
+5. SAFETY AND VR USE
+   The Software alters motion and the position of the play space in virtual
+   reality (world rotation, locomotion, tilt, simulated lag, etc.) and may
+   cause motion sickness, dizziness, nausea and disorientation. Use it at
+   your own risk, in a safe area, take breaks and stop if you feel unwell.
+   The Software installs a SteamVR driver and changes SteamVR settings;
+   updates to SteamVR, games or anti-cheat systems may cause
+   incompatibilities. You are responsible for complying with the rules of
+   the games and services in which you use the Software.
+
+6. NO WARRANTY
+   The Software is provided "AS IS", without warranty of any kind, express
+   or implied, including fitness for a particular purpose, uninterrupted
+   operation or freedom from errors, to the maximum extent permitted by
+   applicable law.
+
+7. LIMITATION OF LIABILITY
+   To the maximum extent permitted by applicable law, the licensor is not
+   liable for any direct or indirect damages, including injuries while
+   using VR, data loss, game or service account bans, or hardware or
+   software failures, arising from the use of or inability to use the
+   Software. Where liability cannot be excluded, it is limited to the
+   amount you actually paid for the Software.
+
+8. TERMINATION
+   This license terminates automatically if you breach any of its terms.
+   Upon termination you must stop using the Software and delete all copies.
+
+9. UPDATES AND CHANGES
+   The licensor may release updates and change this agreement. Updates are
+   governed by the version of the agreement included with them.
+
+10. MISCELLANEOUS
+   If any provision of this agreement is held invalid, the remaining
+   provisions stay in effect. In case of discrepancy between the Russian and
+   English texts, the Russian text prevails.
