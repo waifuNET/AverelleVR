@@ -14,9 +14,9 @@
 </p>
 
 <p align="center">
-  <a href="https://waifunet.github.io/AverelleVR/"><b>🌐 Website</b></a> ·
-  <a href="https://waifunet.github.io/AverelleVR/guide.html"><b>📖 Guide</b></a> ·
-  <a href="https://github.com/waifuNET/AverelleVR/releases"><b>⬇️ Download</b></a> ·
+  <a href="https://waifunet.github.io/AverelleVR/"><b><img src="docs/icons/globe.svg" width="18" height="18" alt="" align="top"> Website</b></a> ·
+  <a href="https://waifunet.github.io/AverelleVR/guide.html"><b><img src="docs/icons/layers.svg" width="18" height="18" alt="" align="top"> Guide</b></a> ·
+  <a href="https://github.com/waifuNET/AverelleVR/releases"><b><img src="docs/icons/download.svg" width="18" height="18" alt="" align="top"> Download</b></a> ·
   <a href="#-features">Features</a> ·
   <a href="#-quick-start">Quick start</a> ·
   <a href="https://github.com/waifuNET/AverelleVR/issues">Report a problem</a>
@@ -28,24 +28,24 @@
 
 ---
 
-## ✨ Features
+## <img src="docs/icons/sparkle.svg" width="26" height="26" alt="" align="top"> Features
 
 | Area | What you get |
 |---|---|
-| 🌍 **Space** | World rotation, MKS mode, dragging, turning, offsets and gravity |
-| 🚧 **Bounds** | Play area look, wall warnings, auto turn and cable detangling |
-| 🖥️ **Overlays** | Desktop windows in VR and a wrist panel |
-| 🎮 **Controllers** | Smart binds with your own button combos |
-| 🔊 **Audio** | Mic control, push-to-talk, media keys and device switching |
-| 🎵 **Soundpad** | Sounds for you and into your mic, with a VR panel |
-| 💬 **OSC** | VRChat chatbox with music, lyrics, heart rate and PC stats |
-| ⚙️ **SteamVR** | Video and system settings, statistics and profiles |
+| <img src="docs/icons/cube.svg" width="18" height="18" alt="" align="top"> **Space** | World rotation, MKS mode, dragging, turning, offsets and gravity |
+| <img src="docs/icons/shield.svg" width="18" height="18" alt="" align="top"> **Bounds** | Play area look, wall warnings, auto turn and cable detangling |
+| <img src="docs/icons/monitor.svg" width="18" height="18" alt="" align="top"> **Overlays** | Desktop windows in VR and a wrist panel |
+| <img src="docs/icons/gamepad.svg" width="18" height="18" alt="" align="top"> **Controllers** | Smart binds with your own button combos |
+| <img src="docs/icons/speaker.svg" width="18" height="18" alt="" align="top"> **Audio** | Mic control, push-to-talk, media keys and device switching |
+| <img src="docs/icons/music.svg" width="18" height="18" alt="" align="top"> **Soundpad** | Sounds for you and into your mic, with a VR panel |
+| <img src="docs/icons/osc.svg" width="18" height="18" alt="" align="top"> **OSC** | VRChat chatbox with music, lyrics, heart rate and PC stats |
+| <img src="docs/icons/headset.svg" width="18" height="18" alt="" align="top"> **SteamVR** | Video and system settings, statistics and profiles |
 
 One interface, two places: the **same panel** opens in a desktop window and in the SteamVR dashboard.
 
 ---
 
-## 🌍 Move through any world
+## <img src="docs/icons/cube.svg" width="26" height="26" alt="" align="top"> Move through any world
 
 <p align="center">
   <img src="docs/images/space.png" alt="Space overview" width="92%">
@@ -70,7 +70,7 @@ One interface, two places: the **same panel** opens in a desktop window and in t
 
 ---
 
-## ⌚ Everything on your wrist
+## <img src="docs/icons/watch.svg" width="26" height="26" alt="" align="top"> Everything on your wrist
 
 Glance at your wrist like at a watch. No button needed.
 
@@ -89,7 +89,7 @@ Glance at your wrist like at a watch. No button needed.
 
 ---
 
-## 🖥️ Your desktop inside VR
+## <img src="docs/icons/monitor.svg" width="26" height="26" alt="" align="top"> Your desktop inside VR
 
 - Put any **monitor or app window** into your headset.
 - Leave it in the room or the game world, make it follow you, or pin it to a hand or your view.
@@ -98,7 +98,7 @@ Glance at your wrist like at a watch. No button needed.
 
 ---
 
-## 🎵 Soundpad
+## <img src="docs/icons/music.svg" width="26" height="26" alt="" align="top"> Soundpad
 
 Play sounds for yourself and for others — from the desktop, with hotkeys, or from a panel in VR.
 
@@ -116,7 +116,7 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 
 ---
 
-## ⚙️ SteamVR at hand
+## <img src="docs/icons/headset.svg" width="26" height="26" alt="" align="top"> SteamVR at hand
 
 <p align="center">
   <img src="docs/images/steamvr.png" alt="SteamVR status page" width="92%">
@@ -128,7 +128,7 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 - **Profiles** — save and restore offsets, bounds, video and audio settings.
 
 <details>
-<summary><b>🧰 And more</b></summary>
+<summary><b><img src="docs/icons/puzzle.svg" width="18" height="18" alt="" align="top"> And more</b></summary>
 <br>
 
 - **Smart binds** — double taps, long presses and AND/OR combos.
@@ -141,7 +141,7 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 
 ---
 
-## 🚀 Quick start
+## <img src="docs/icons/rocket.svg" width="26" height="26" alt="" align="top"> Quick start
 
 1. Download the latest build from [Releases](https://github.com/waifuNET/AverelleVR/releases) and unpack it.
 2. Run `AverelleVR.exe`. If SteamVR is not running yet, the app waits for it.
@@ -161,7 +161,7 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 
 ---
 
-## ⚠️ Safety
+## <img src="docs/icons/info.svg" width="26" height="26" alt="" align="top"> Safety
 
 AVERELLE VR moves the virtual world around you, which can cause motion sickness, dizziness or disorientation.
 Play in a safe area, take breaks and stop if you feel unwell. You are responsible for following the rules of the
@@ -169,7 +169,7 @@ games and services where you use it.
 
 ---
 
-## 📄 License
+## <img src="docs/icons/lock.svg" width="26" height="26" alt="" align="top"> License
 
 AVERELLE VR is proprietary software. © 2026 WaifNET. All rights reserved.
 Its source code is not published here. Use of the app is covered by the [End User License Agreement](EULA.txt).
