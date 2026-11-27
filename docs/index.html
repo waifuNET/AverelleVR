@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AVERELLE VR — SteamVR companion</title>
+  <meta name="description" content="SteamVR tools: world movement, desktop windows, wrist panel, soundpad, VRChat chatbox and more.">
+  <meta property="og:title" content="AVERELLE VR — SteamVR companion">
+  <meta property="og:description" content="SteamVR tools: world movement, desktop windows, wrist panel, soundpad, VRChat chatbox and more.">
+  <meta property="og:image" content="https://waifunet.github.io/AverelleVR/images/banner.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./"><img src="favicon.svg" alt="" width="28" height="28">AVERELLE <b>VR</b></a>
+    <nav>
+      <a href="./"><span class="en" lang="en">Overview</span><span class="ru" lang="ru">Обзор</span></a>
+      <a href="guide.html"><span class="en" lang="en">Guide</span><span class="ru" lang="ru">Инструкция</span></a>
+      <a href="https://github.com/waifuNET/AverelleVR/releases"><span class="en" lang="en">Download</span><span class="ru" lang="ru">Скачать</span></a>
+      <a href="https://github.com/waifuNET/AverelleVR">GitHub</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="en">EN</button><button type="button" data-set="ru">RU</button>
+    </div>
+  </div>
+</header>
+<main>
+<div class="wrap hero">
+  <img class="banner" src="images/banner.png" alt="AVERELLE VR — Enhance · Control · Explore" width="1600" height="294">
+  <h1><span class="en" lang="en">A SteamVR companion that makes VR more comfortable and more fun</span><span class="ru" lang="ru">Инструменты для SteamVR, с которыми в VR удобнее и интереснее</span></h1>
+  <p class="lead"><span class="en" lang="en">Move and rotate the world, bring your desktop into VR, check your wrist, play sounds into your mic and more.</span><span class="ru" lang="ru">Двигай и вращай мир, выноси окна ПК в VR, смотри на запястье, включай звуки в микрофон и многое другое.</span></p>
+  <div class="btns">
+    <a class="btn main" href="https://github.com/waifuNET/AverelleVR/releases"><span class="en" lang="en">Download for Windows</span><span class="ru" lang="ru">Скачать для Windows</span></a>
+    <a class="btn" href="guide.html"><span class="en" lang="en">How it works</span><span class="ru" lang="ru">Как всё работает</span></a>
+  </div>
+  <p class="small">Windows 10/11 x64 · SteamVR · <span class="en" lang="en">no .NET installation needed</span><span class="ru" lang="ru">.NET ставить не нужно</span></p>
+  <div class="note"><span class="en" lang="en">The first public build is not out yet. It will appear on the <a href="https://github.com/waifuNET/AverelleVR/releases">Releases</a> page.</span><span class="ru" lang="ru">Первой публичной сборки пока нет. Она появится на странице <a href="https://github.com/waifuNET/AverelleVR/releases">релизов</a>.</span></div>
+  <figure class="shot "><a class="en zoom" href="img/en/home.webp"><img src="img/en/home.webp" width="1600" height="900" alt="Home screen" loading="lazy"></a><a class="ru zoom" href="img/ru/home.webp"><img src="img/ru/home.webp" width="1600" height="900" alt="Главный экран" loading="lazy"></a><figcaption><span class="en" lang="en">Home screen</span><span class="ru" lang="ru">Главный экран</span></figcaption></figure>
+</div>
+
+<section class="wrap">
+  <h2><span class="en" lang="en">Tools</span><span class="ru" lang="ru">Инструменты</span></h2>
+  <div class="grid"><a class="card" href="guide.html#space"><span class="ico">🌍</span><h3><span class="en" lang="en">Space</span><span class="ru" lang="ru">Пространство</span></h3><p><span class="en" lang="en">World rotation, MKS mode, dragging, turning, offsets and gravity.</span><span class="ru" lang="ru">Вращение мира, MKS mode, перетаскивание, повороты, смещение и гравитация.</span></p></a><a class="card" href="guide.html#bounds"><span class="ico">🚧</span><h3><span class="en" lang="en">Bounds</span><span class="ru" lang="ru">Границы</span></h3><p><span class="en" lang="en">Play area look, wall warnings, auto turn and cable detangling.</span><span class="ru" lang="ru">Вид границ, предупреждение у стен, автоповорот и распутывание провода.</span></p></a><a class="card" href="guide.html#windows"><span class="ico">🖥️</span><h3><span class="en" lang="en">Desktop windows</span><span class="ru" lang="ru">Окна ПК</span></h3><p><span class="en" lang="en">Monitors and apps inside the headset, with a laser mouse and keyboard.</span><span class="ru" lang="ru">Мониторы и программы прямо в шлеме, с мышью-лазером и клавиатурой.</span></p></a><a class="card" href="guide.html#wrist"><span class="ico">⌚</span><h3><span class="en" lang="en">Wrist panel</span><span class="ru" lang="ru">Панель на запястье</span></h3><p><span class="en" lang="en">Clock, battery, performance, music and quick actions.</span><span class="ru" lang="ru">Часы, заряд, производительность, музыка и быстрые действия.</span></p></a><a class="card" href="guide.html#controls"><span class="ico">🎮</span><h3><span class="en" lang="en">Controls</span><span class="ru" lang="ru">Управление</span></h3><p><span class="en" lang="en">Your own bindings and smart combos: double tap, long press, AND / OR.</span><span class="ru" lang="ru">Свои привязки и умные бинды: двойное и долгое нажатие, И / ИЛИ.</span></p></a><a class="card" href="guide.html#audio"><span class="ico">🔊</span><h3><span class="en" lang="en">Audio</span><span class="ru" lang="ru">Звук</span></h3><p><span class="en" lang="en">Microphone, push-to-talk, media keys and device switching.</span><span class="ru" lang="ru">Микрофон, «нажми и говори», медиа-клавиши и выбор устройств.</span></p></a><a class="card" href="guide.html#soundpad"><span class="ico">🎵</span><h3><span class="en" lang="en">Soundpad</span><span class="ru" lang="ru">Саундпад</span></h3><p><span class="en" lang="en">Sounds for you and into your mic, with a panel in VR.</span><span class="ru" lang="ru">Звуки себе и в микрофон, с панелью в VR.</span></p></a><a class="card" href="guide.html#osc"><span class="ico">💬</span><h3><span class="en" lang="en">OSC</span><span class="ru" lang="ru">OSC</span></h3><p><span class="en" lang="en">VRChat chatbox with music, lyrics, heart rate and PC stats.</span><span class="ru" lang="ru">Чатбокс VRChat: музыка, слова песен, пульс и данные ПК.</span></p></a><a class="card" href="guide.html#steamvr"><span class="ico">⚙️</span><h3><span class="en" lang="en">SteamVR</span><span class="ru" lang="ru">SteamVR</span></h3><p><span class="en" lang="en">Video and system settings, statistics and profiles.</span><span class="ru" lang="ru">Настройки видео и системы, статистика и профили.</span></p></a></div>
+</section>
+
+<section class="wrap split">
+  <div>
+    <h2><span class="en" lang="en">One panel, two places</span><span class="ru" lang="ru">Одна панель в двух местах</span></h2>
+    <p><span class="en" lang="en">The same interface opens in a Windows window and in the SteamVR dashboard. Change a setting on the PC and you see it in the headset right away, and the other way round.</span><span class="ru" lang="ru">Один и тот же интерфейс открывается в окне Windows и в панели SteamVR. Поменял настройку на ПК — она сразу видна в шлеме, и наоборот.</span></p>
+    <ul><li><span class="en" lang="en">Works in English and Russian</span><span class="ru" lang="ru">Русский и английский язык</span></li><li><span class="en" lang="en">Can start together with SteamVR, quietly in the tray</span><span class="ru" lang="ru">Может запускаться вместе со SteamVR, тихо в трей</span></li><li><span class="en" lang="en">Settings are saved automatically</span><span class="ru" lang="ru">Настройки сохраняются сами</span></li></ul>
+  </div>
+  <figure class="shot "><a class="en zoom" href="img/en/settings.webp"><img src="img/en/settings.webp" width="1600" height="900" alt="General settings" loading="lazy"></a><a class="ru zoom" href="img/ru/settings.webp"><img src="img/ru/settings.webp" width="1600" height="900" alt="Основные настройки" loading="lazy"></a><figcaption><span class="en" lang="en">General settings</span><span class="ru" lang="ru">Основные настройки</span></figcaption></figure>
+</section>
+
+<section class="wrap">
+  <h2><span class="en" lang="en">Move through any world</span><span class="ru" lang="ru">Двигайся в любом мире</span></h2>
+  <div class="pair"><figure class="shot "><a class="en zoom" href="img/en/roll.webp"><img src="img/en/roll.webp" width="1600" height="900" alt="World rotation" loading="lazy"></a><a class="ru zoom" href="img/ru/roll.webp"><img src="img/ru/roll.webp" width="1600" height="900" alt="Поворот мира" loading="lazy"></a><figcaption><span class="en" lang="en">World rotation</span><span class="ru" lang="ru">Поворот мира</span></figcaption></figure><figure class="shot "><a class="en zoom" href="img/en/swim.webp"><img src="img/en/swim.webp" width="1600" height="900" alt="MKS mode: zero-gravity movement" loading="lazy"></a><a class="ru zoom" href="img/ru/swim.webp"><img src="img/ru/swim.webp" width="1600" height="900" alt="MKS mode: движение в невесомости" loading="lazy"></a><figcaption><span class="en" lang="en">MKS mode: zero-gravity movement</span><span class="ru" lang="ru">MKS mode: движение в невесомости</span></figcaption></figure></div>
+</section>
+
+<section class="wrap">
+  <h2><span class="en" lang="en">Everything on your wrist</span><span class="ru" lang="ru">Всё на запястье</span></h2>
+  <figure class="shot medium"><a class="en zoom" href="img/en/wrist-panels.webp"><img src="img/en/wrist-panels.webp" width="920" height="580" alt="Clock, performance, music and quick actions" loading="lazy"></a><a class="ru zoom" href="img/ru/wrist-panels.webp"><img src="img/ru/wrist-panels.webp" width="920" height="580" alt="Часы, производительность, музыка и быстрые действия" loading="lazy"></a><figcaption><span class="en" lang="en">Clock, performance, music and quick actions</span><span class="ru" lang="ru">Часы, производительность, музыка и быстрые действия</span></figcaption></figure>
+</section>
+
+<section class="wrap">
+  <h2><span class="en" lang="en">Soundpad</span><span class="ru" lang="ru">Саундпад</span></h2>
+  <div class="pair"><figure class="shot "><a class="en zoom" href="img/en/soundpad.webp"><img src="img/en/soundpad.webp" width="1600" height="900" alt="Sound board on the PC" loading="lazy"></a><a class="ru zoom" href="img/ru/soundpad.webp"><img src="img/ru/soundpad.webp" width="1600" height="900" alt="Доска звуков на ПК" loading="lazy"></a><figcaption><span class="en" lang="en">Sound board on the PC</span><span class="ru" lang="ru">Доска звуков на ПК</span></figcaption></figure><figure class="shot "><a class="en zoom" href="img/en/soundpad_vr.webp"><img src="img/en/soundpad_vr.webp" width="1000" height="640" alt="The same board in VR" loading="lazy"></a><a class="ru zoom" href="img/ru/soundpad_vr.webp"><img src="img/ru/soundpad_vr.webp" width="1000" height="640" alt="Та же доска в VR" loading="lazy"></a><figcaption><span class="en" lang="en">The same board in VR</span><span class="ru" lang="ru">Та же доска в VR</span></figcaption></figure></div>
+</section>
+
+<section class="wrap" id="start">
+  <h2><span class="en" lang="en">Quick start</span><span class="ru" lang="ru">Быстрый старт</span></h2>
+  <ol class="steps"><li><span class="en" lang="en">Download the latest build from <a href="https://github.com/waifuNET/AverelleVR/releases">Releases</a> and unpack it.</span><span class="ru" lang="ru">Скачай свежую сборку со страницы <a href="https://github.com/waifuNET/AverelleVR/releases">релизов</a> и распакуй.</span></li><li><span class="en" lang="en">Run <code>AverelleVR.exe</code>. If SteamVR is not running yet, the app waits for it.</span><span class="ru" lang="ru">Запусти <code>AverelleVR.exe</code>. Если SteamVR ещё не запущен, программа подождёт.</span></li><li><span class="en" lang="en">Start SteamVR and open <b>AVERELLE VR</b> in the dashboard.</span><span class="ru" lang="ru">Запусти SteamVR и открой <b>AVERELLE VR</b> в панели SteamVR.</span></li><li><span class="en" lang="en">Assign the buttons you need in <b>SteamVR → Controller Bindings</b>.</span><span class="ru" lang="ru">Назначь нужные кнопки в <b>SteamVR → Привязки контроллера</b>.</span></li></ol>
+  <div class="warn"><span class="en" lang="en">Movement and feature buttons are <b>not bound by default</b>, so they never get in the way of your games.</span><span class="ru" lang="ru">Кнопки движения и функций <b>по умолчанию не назначены</b>, чтобы не мешать играм.</span></div>
+  <div class="btns"><a class="btn main" href="guide.html"><span class="en" lang="en">Read the full guide</span><span class="ru" lang="ru">Открыть полную инструкцию</span></a></div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 WaifNET · <a href="https://github.com/waifuNET/AverelleVR/blob/main/EULA.txt">EULA</a> · <a href="https://github.com/waifuNET/AverelleVR/blob/main/THIRD-PARTY-NOTICES.txt"><span class="en" lang="en">Third-party notices</span><span class="ru" lang="ru">Сторонние компоненты</span></a></span>
+    <span><a href="https://github.com/waifuNET/AverelleVR/issues"><span class="en" lang="en">Report a problem</span><span class="ru" lang="ru">Сообщить о проблеме</span></a> · made by <a href="https://vrchat.com/home/user/usr_63489efb-b44e-4709-a8bf-3cf8b935778b">@WaifNET</a></span>
+  </div>
+</footer>
+<dialog id="viewer"><img alt=""></dialog>
+</body>
+</html>

@@ -14,6 +14,8 @@
 </p>
 
 <p align="center">
+  <a href="https://waifunet.github.io/AverelleVR/"><b>🌐 Website</b></a> ·
+  <a href="https://waifunet.github.io/AverelleVR/guide.html"><b>📖 Guide</b></a> ·
   <a href="https://github.com/waifuNET/AverelleVR/releases"><b>⬇️ Download</b></a> ·
   <a href="#-features">Features</a> ·
   <a href="#-quick-start">Quick start</a> ·
