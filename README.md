@@ -26,9 +26,6 @@
   <img src="docs/images/home.png" alt="AVERELLE VR home screen" width="92%">
 </p>
 
-> [!NOTE]
-> The first public build is not out yet. It will appear on the [Releases](https://github.com/waifuNET/AverelleVR/releases) page.
-
 ---
 
 ## ✨ Features
