@@ -39,7 +39,7 @@
 | <img src="docs/icons/gamepad.svg" width="18" height="18" alt="" align="top"> **Controllers** | Smart binds with your own button combos |
 | <img src="docs/icons/body.svg" width="18" height="18" alt="" align="top"> **Body trackers** | Full body estimated from your headset and controllers, as an optional separate driver |
 | <img src="docs/icons/speaker.svg" width="18" height="18" alt="" align="top"> **Audio** | Mic control, push-to-talk, media keys and device switching |
-| <img src="docs/icons/music.svg" width="18" height="18" alt="" align="top"> **Soundpad** | Sounds for you and into your mic, with a VR panel |
+| <img src="docs/icons/music.svg" width="18" height="18" alt="" align="top"> **Soundpad** | Sounds and app audio into your mic, with a VR panel |
 | <img src="docs/icons/osc.svg" width="18" height="18" alt="" align="top"> **OSC** | VRChat chatbox with music, lyrics, heart rate and PC stats |
 | <img src="docs/icons/headset.svg" width="18" height="18" alt="" align="top"> **SteamVR** | Video and system settings, statistics and profiles |
 
@@ -55,7 +55,7 @@ One interface, two places: the **same panel** opens in a desktop window and in t
 
 - **World rotation** — grab the world and turn it with your hand: around one axis or freely, even upside down.
 - **MKS mode** — zero-gravity movement. Hold the grips and push off with your hands. It is always off when you come back: you turn it on yourself.
-- **Dragging and turning** — pull yourself around; snap, smooth and hand-driven turns.
+- **Dragging and turning** — pull yourself around, optionally twisting the controller to turn the world; snap, smooth and hand-driven turns.
 - **Offsets and gravity** — adjust height and floor, fall, or throw yourself.
 - **6DOF through SteamVR** — tilt without a driver when your SteamVR supports it. An optional AVERELLE VR driver is the fallback.
 
@@ -109,7 +109,7 @@ Glance at your wrist like at a watch. No button needed.
 
 - Put any **monitor or app window** into your headset.
 - Leave it in the room or the game world, make it follow you, or pin it to a hand or your view.
-- Use the laser as a **mouse** and type with the SteamVR **keyboard**.
+- Use the laser as a **mouse** and type with the SteamVR **keyboard**. Windows work with the SteamVR menu open too.
 - Adjust size, opacity, brightness, curvature and frame rate.
 
 ---
@@ -128,6 +128,9 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 
 - Colorful buttons with icons, per-sound volume, looping and hotkeys.
 - Mix your **voice and sounds**, with an equalizer and a compressor.
+- **App audio** — let others hear one app, such as a browser or a music player (Windows 10 2004 or newer). The whole app is shared.
+- **Ducking** — sounds and app audio get quieter while you talk, with an adjustable threshold and fade.
+- Pick sounds in the built-in file browser, on the PC or in the headset.
 - To let others hear the sounds, install [VB-Audio Virtual Cable](https://vb-audio.com/Cable/).
 
 ---
