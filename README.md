@@ -109,7 +109,7 @@ Glance at your wrist like at a watch. No button needed.
 
 - Put any **monitor or app window** into your headset.
 - Leave it in the room or the game world, make it follow you, or pin it to a hand or your view.
-- Use the laser as a **mouse** and type with the SteamVR **keyboard**. Windows work with the SteamVR menu open too.
+- Use the laser as a **mouse**, scroll with the stick and type with the SteamVR **keyboard**. Windows work with the SteamVR menu open too.
 - Adjust size, opacity, brightness, curvature and frame rate.
 
 ---
