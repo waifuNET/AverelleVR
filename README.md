@@ -11,6 +11,7 @@
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-7B5CFF?style=for-the-badge" alt="Windows 10 / 11 x64">
   <img src="https://img.shields.io/badge/SteamVR-required-7B5CFF?style=for-the-badge&logo=steam&logoColor=white" alt="SteamVR required">
   <img src="https://img.shields.io/badge/UI-English%20%7C%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-7B5CFF?style=for-the-badge" alt="English and Russian UI">
+  <img src="https://img.shields.io/badge/status-beta-E0A030?style=for-the-badge" alt="Beta">
 </p>
 
 <p align="center">
@@ -36,6 +37,7 @@
 | <img src="docs/icons/shield.svg" width="18" height="18" alt="" align="top"> **Bounds** | Play area look, wall warnings, auto turn and cable detangling |
 | <img src="docs/icons/monitor.svg" width="18" height="18" alt="" align="top"> **Overlays** | Desktop windows in VR and a wrist panel |
 | <img src="docs/icons/gamepad.svg" width="18" height="18" alt="" align="top"> **Controllers** | Smart binds with your own button combos |
+| <img src="docs/icons/body.svg" width="18" height="18" alt="" align="top"> **Body trackers** | Full body estimated from your headset and controllers, as an optional separate driver |
 | <img src="docs/icons/speaker.svg" width="18" height="18" alt="" align="top"> **Audio** | Mic control, push-to-talk, media keys and device switching |
 | <img src="docs/icons/music.svg" width="18" height="18" alt="" align="top"> **Soundpad** | Sounds for you and into your mic, with a VR panel |
 | <img src="docs/icons/osc.svg" width="18" height="18" alt="" align="top"> **OSC** | VRChat chatbox with music, lyrics, heart rate and PC stats |
@@ -52,7 +54,7 @@ One interface, two places: the **same panel** opens in a desktop window and in t
 </p>
 
 - **World rotation** — grab the world and turn it with your hand: around one axis or freely, even upside down.
-- **MKS mode** — zero-gravity movement. Hold the grips and push off with your hands.
+- **MKS mode** — zero-gravity movement. Hold the grips and push off with your hands. It is always off when you come back: you turn it on yourself.
 - **Dragging and turning** — pull yourself around; snap, smooth and hand-driven turns.
 - **Offsets and gravity** — adjust height and floor, fall, or throw yourself.
 - **6DOF through SteamVR** — tilt without a driver when your SteamVR supports it. An optional AVERELLE VR driver is the fallback.
@@ -67,6 +69,20 @@ One interface, two places: the **same panel** opens in a desktop window and in t
     <td align="center"><sub><b>MKS mode</b></sub></td>
   </tr>
 </table>
+
+---
+
+## <img src="docs/icons/body.svg" width="26" height="26" alt="" align="top"> Body trackers
+
+Virtual SteamVR trackers for your whole body, estimated from the headset and two controllers. No extra hardware.
+
+- **Choose the trackers** — hips, chest, elbows, knees and feet.
+- **Poses** — standing, steps, sitting on a chair or the floor, lying, kneeling, on all fours, dancing and a bed mode.
+- **Calibration** — a T-pose, or a wizard with instructions inside VR.
+- **Separate driver** — nothing is added to SteamVR until you install it, and you can remove it at any time. Useful if you also have other trackers.
+- They keep working when the app is closed.
+
+This is an estimate, not real tracking: legs and hips are guessed from your head and hands.
 
 ---
 
@@ -134,7 +150,7 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 - **Smart binds** — double taps, long presses and AND/OR combos.
 - **Utilities** — keyboard shortcuts, alarm and timer.
 - **Audio extras** — audio mirror and proximity-sensor mute.
-- **Fake lag** — makes hands and trackers jerk like on a bad ping (needs the driver).
+- **Fake lag** — makes hands and trackers jerk like on a bad ping (needs the driver). It pauses while the SteamVR dashboard is open, so menus stay easy to use.
 - **OSC links** — avatar parameters, incoming data and forwarding to other devices.
 
 </details>
