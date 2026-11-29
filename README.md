@@ -37,6 +37,7 @@
 | <img src="docs/icons/shield.svg" width="18" height="18" alt="" align="top"> **Bounds** | Play area look, wall warnings, auto turn and cable detangling |
 | <img src="docs/icons/monitor.svg" width="18" height="18" alt="" align="top"> **Overlays** | Desktop windows in VR and a wrist panel |
 | <img src="docs/icons/gamepad.svg" width="18" height="18" alt="" align="top"> **Controllers** | Smart binds with your own button combos |
+| <img src="docs/icons/globe.svg" width="18" height="18" alt="" align="top"> **World position** | VRChat coordinates and friends in the same instance, with the [avatar package](#avatar-package) (beta) |
 | <img src="docs/icons/body.svg" width="18" height="18" alt="" align="top"> **Body trackers** | Full body estimated from your headset and controllers, as an optional separate driver |
 | <img src="docs/icons/speaker.svg" width="18" height="18" alt="" align="top"> **Audio** | Mic control, push-to-talk, media keys and device switching |
 | <img src="docs/icons/music.svg" width="18" height="18" alt="" align="top"> **Soundpad** | Sounds and app audio into your mic, with a VR panel |
@@ -79,10 +80,43 @@ Virtual SteamVR trackers for your whole body, estimated from the headset and two
 - **Choose the trackers** — hips, chest, elbows, knees and feet.
 - **Poses** — standing, steps, sitting on a chair or the floor, lying, kneeling, on all fours, dancing and a bed mode.
 - **Calibration** — a T-pose, or a wizard with instructions inside VR.
+- **Batteries** — charge and state of every device, warnings and a separate VR panel.
 - **Separate driver** — nothing is added to SteamVR until you install it, and you can remove it at any time. Useful if you also have other trackers.
 - They keep working when the app is closed.
 
 This is an estimate, not real tracking: legs and hips are guessed from your head and hands.
+
+---
+
+## <a id="avatar-package"></a><img src="docs/icons/globe.svg" width="26" height="26" alt="" align="top"> Avatar package, coordinates and friends
+
+**AVERELLE VR Position** is a Unity prefab for your VRChat avatar. It sends your world position to the app over OSC.
+
+**[Download AVERELLE_VR_Position_1.1.1.unitypackage](docs/download/AVERELLE_VR_Position_1.1.1.unitypackage?raw=true)** (also attached to the latest release) · [Full instructions](https://waifunet.github.io/AverelleVR/guide.html#avatar)
+
+| | Full | Mini |
+|---|---|---|
+| Sends | position, body points and rotations | position only |
+| Avatar | humanoid | any |
+| PC performance rank (raycasts) | Poor | Good |
+| Synced parameter memory | 0 bits | 0 bits |
+
+**Add it to your avatar** (VRChat SDK 3.10.4+ and [Modular Avatar](https://modular-avatar.nadena.dev/); back up your project first):
+
+1. Import the package.
+2. Select the avatar, then `Tools → AVERELLE VR → Add Position To Selected Avatar` (or `Add Position Mini To Selected Avatar`).
+3. Upload the avatar.
+4. In VRChat: **Options → OSC → Enabled**, then **Reset Config** once (again after every prefab update).
+5. In AVERELLE VR: OSC receive port **9001**, then **Features → World position → Coordinates** and turn on receiving.
+
+What you get:
+
+- **Coordinates** — your position in the VRChat world, on the PC and on a VR panel.
+- **Friends** (full package) — a label above friends in the same instance. Add each other with a one-time code. The server test has been checked in game; playing with a second person has not been tested yet.
+- **Through walls** — experimental, not tested in game yet: meant to stop AVERELLE VR movement at walls, floor and ceiling.
+
+> [!NOTE]
+> Friends is off by default. While it is on, the AVERELLE VR server receives your world position, your VRChat name and user ID, and sees your IP address. Positions are passed only to mutual friends in the same instance. The connection is encrypted (not end-to-end), and positions are not saved to disk.
 
 ---
 
@@ -169,12 +203,6 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 
 > [!IMPORTANT]
 > Movement and feature buttons are **not bound by default**, so they never get in the way of your games.
-
-| Key | Action |
-|:---:|---|
-| <kbd>F8</kbd> | Self-test |
-| <kbd>F9</kbd> | Grab (world rotation and MKS mode) |
-| <kbd>F10</kbd> | Reset position |
 
 **Requirements:** Windows 10/11 x64 and SteamVR. No .NET installation needed.
 
