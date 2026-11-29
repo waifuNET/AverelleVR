@@ -111,8 +111,8 @@ This is an estimate, not real tracking: legs and hips are guessed from your head
 
 What you get:
 
-- **Coordinates** — your position in the VRChat world, on the PC and on a VR panel.
-- **Friends** (full package) — a label above friends in the same instance. Add each other with a one-time code. The server test has been checked in game; playing with a second person has not been tested yet.
+- **Coordinates** — your position in the VRChat world, on the PC and on a VR panel. The world scale is measured automatically while you stand.
+- **Friends** (full package) — a label above friends in the same instance. Add each other with a one-time code. Label placement was improved in 1.0.5 and checked with the test marker; it has not been rechecked with a second person since. The test marker stays at one spot in the world, so you can check the label alone.
 - **Through walls** — experimental, not tested in game yet: meant to stop AVERELLE VR movement at walls, floor and ceiling.
 
 > [!NOTE]
