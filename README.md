@@ -35,16 +35,18 @@
 |---|---|
 | <img src="docs/icons/cube.svg" width="18" height="18" alt="" align="top"> **Space** | World rotation, MKS mode, dragging, turning, offsets and gravity |
 | <img src="docs/icons/shield.svg" width="18" height="18" alt="" align="top"> **Bounds** | Play area look, wall warnings, auto turn and cable detangling |
-| <img src="docs/icons/monitor.svg" width="18" height="18" alt="" align="top"> **Overlays** | Desktop windows in VR and a wrist panel |
-| <img src="docs/icons/gamepad.svg" width="18" height="18" alt="" align="top"> **Controllers** | Smart binds with your own button combos |
+| <img src="docs/icons/monitor.svg" width="18" height="18" alt="" align="top"> **Overlays** | Desktop windows in VR, the app itself in a VR window and a wrist panel |
+| <img src="docs/icons/gamepad.svg" width="18" height="18" alt="" align="top"> **Controllers** | Smart binds with your own button combos, including the trigger and face buttons |
 | <img src="docs/icons/globe.svg" width="18" height="18" alt="" align="top"> **World position** | VRChat coordinates and friends in the same instance, with the [avatar package](#avatar-package) (beta) |
-| <img src="docs/icons/body.svg" width="18" height="18" alt="" align="top"> **Body trackers** | Full body estimated from your headset and controllers, as an optional separate driver |
+| <img src="docs/icons/info.svg" width="18" height="18" alt="" align="top"> **VRChat events** | Joins, boops, invites and friend activity from VRChat and VRCX, in the headset and on the desktop |
+| <img src="docs/icons/body.svg" width="18" height="18" alt="" align="top"> **Body trackers** | Full body estimated from your headset and controllers, as an optional separate driver. Spring bones and Roffls for any trackers |
 | <img src="docs/icons/speaker.svg" width="18" height="18" alt="" align="top"> **Audio** | Mic control, push-to-talk, media keys and device switching |
 | <img src="docs/icons/music.svg" width="18" height="18" alt="" align="top"> **Soundpad** | Sounds and app audio into your mic, with a VR panel |
 | <img src="docs/icons/osc.svg" width="18" height="18" alt="" align="top"> **OSC** | VRChat chatbox with music, lyrics, heart rate and PC stats |
 | <img src="docs/icons/headset.svg" width="18" height="18" alt="" align="top"> **SteamVR** | Video and system settings, statistics and profiles |
 
 One interface, two places: the **same panel** opens in a desktop window and in the SteamVR dashboard.
+The **PC / VR / All** switch in the status bar shows only what you need: PC hides what works only in the headset.
 
 ---
 
@@ -78,13 +80,24 @@ One interface, two places: the **same panel** opens in a desktop window and in t
 Virtual SteamVR trackers for your whole body, estimated from the headset and two controllers. No extra hardware.
 
 - **Choose the trackers** — hips, chest, elbows, knees and feet.
-- **Poses** — standing, steps, sitting on a chair or the floor, lying, kneeling, on all fours, dancing and a bed mode.
+- **Poses** — standing, steps, sitting on a chair or the floor, lying, kneeling, on all fours and a bed mode. Dancing is a switch you turn on yourself.
+- **Turn with your hands** — while sitting or lying, point both hands to one side and the body turns there.
+- **Own 3D models and icons** in SteamVR for every body part.
 - **Calibration** — a T-pose, or a wizard with instructions inside VR.
 - **Batteries** — charge and state of every device, warnings and a separate VR panel.
 - **Separate driver** — nothing is added to SteamVR until you install it, and you can remove it at any time. Useful if you also have other trackers.
 - They keep working when the app is closed.
 
 This is an estimate, not real tracking: legs and hips are guessed from your head and hands.
+
+### Spring bones and Roffls
+
+Work with any trackers: AVERELLE VR ones, other full-body apps and real trackers. They need the main AVERELLE VR driver and work while the app is running.
+
+- **Spring bones** — trackers follow with inertia, or hang like a rag on a rope, fall to the floor and drag along. Strength, damping, weight and rope length; presets soft, jelly and rag.
+- **Inertia from movement** — choose which AVERELLE VR movements swing the trackers: dragging, MKS mode, gravity and others.
+- **Roffls** — silly effects: twist the body under your head (backwards, upside down, a spinner), hip shake in a pattern, running legs, shiver and body height. Your headset and controllers are never moved.
+- Turn them on and off from wrist tiles and smart binds.
 
 ---
 
@@ -112,11 +125,23 @@ This is an estimate, not real tracking: legs and hips are guessed from your head
 What you get:
 
 - **Coordinates** — your position in the VRChat world, on the PC and on a VR panel. The world scale is measured automatically while you stand.
-- **Friends** (full package) — a label above friends in the same instance. Add each other with a one-time code. Label placement was improved in 1.0.5 and checked with the test marker; it has not been rechecked with a second person since. The test marker stays at one spot in the world, so you can check the label alone.
+- **Friends** (full package) — a label above friends in the same instance. VRChat friends who also use AVERELLE VR are found through [VRCX](https://github.com/vrcx-team/VRCX) by themselves; anyone else can be added with a one-time code or a request to a player in your instance. You can block players.
+- **Friend's body and grab** (experimental) — friends nearby appear as tracker models in SteamVR. Grab a friend with the grip and throw them, if they allow it. Not tested with two people yet.
+- **Test marker** — stays at one spot in the world, so you can check the label alone.
 - **Through walls** — experimental, not tested in game yet: meant to stop AVERELLE VR movement at walls, floor and ceiling.
 
 > [!NOTE]
-> Friends is off by default. While it is on, the AVERELLE VR server receives your world position, your VRChat name and user ID, and sees your IP address. Positions are passed only to mutual friends in the same instance. The connection is encrypted (not end-to-end), and positions are not saved to disk.
+> Friends is off by default. While it is on, the AVERELLE VR server receives your world position and sees your IP address. The VRCX friend list is read on your PC only (read-only, VRCX logins are never touched); the server gets only hashed pair tags. Your VRChat name and ID go to other AVERELLE VR players in your instance in encrypted form. Positions are passed only to friends in the same instance. The connection is encrypted (not end-to-end), and positions are not saved to disk.
+
+---
+
+## <img src="docs/icons/info.svg" width="26" height="26" alt="" align="top"> VRChat events
+
+Turn on **Features → VRChat → Events** to get a feed of what happens around you: players joining and leaving, video, vote kicks, and with [VRCX](https://github.com/vrcx-team/VRCX) also boops, invites, friend requests, friends going online, changing worlds and more.
+
+- A popup in the headset, a small window on the desktop (stays quiet over fullscreen games if you want) and a sound.
+- Choose for each kind of event: popup, feed only or off. Set it up in **Settings → Integrations → Notifications**.
+- Everything stays on your PC. Nothing is sent anywhere.
 
 ---
 
@@ -131,7 +156,7 @@ Glance at your wrist like at a watch. No button needed.
 - **Clock and battery** — headset and controllers, with estimated time left.
 - **Performance** — FPS, GPU frame time, reprojection, CPU and memory.
 - **Music** — whatever is playing in Windows, with playback and volume controls.
-- **Quick actions** — customizable tiles for features that don't need their own button.
+- **Quick actions** — customizable tiles for features that don't need their own button, including every Roffl.
 
 <p align="center">
   <img src="docs/images/wrist.png" alt="Wrist panel settings" width="92%">
@@ -144,6 +169,7 @@ Glance at your wrist like at a watch. No button needed.
 - Put any **monitor or app window** into your headset.
 - Leave it in the room or the game world, make it follow you, or pin it to a hand or your view.
 - Use the laser as a **mouse**, scroll with the stick and type with the SteamVR **keyboard**. Windows work with the SteamVR menu open too.
+- Put **AVERELLE VR itself** into a VR window and press its buttons with the laser or a touch, without taking the headset off.
 - Adjust size, opacity, brightness, curvature and frame rate.
 
 ---
@@ -184,7 +210,9 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 <summary><b><img src="docs/icons/puzzle.svg" width="18" height="18" alt="" align="top"> And more</b></summary>
 <br>
 
-- **Smart binds** — double taps, long presses and AND/OR combos.
+- **Smart binds** — double taps, long presses and AND/OR combos. Besides your own bindings they see the trigger, A/X, B/Y and stick click, and the game keeps getting those buttons.
+- **Driver safety** — the AVERELLE VR driver hooks poses only while the app is running. If SteamVR crashes, the next start is in safe mode, and the home screen tells you what went wrong.
+- **Computer page** (PC mode) — CPU, memory, graphics card and system info.
 - **Utilities** — keyboard shortcuts, alarm and timer.
 - **Audio extras** — audio mirror and proximity-sensor mute.
 - **Fake lag** — makes hands and trackers jerk like on a bad ping (needs the driver). It pauses while the SteamVR dashboard is open, so menus stay easy to use.
