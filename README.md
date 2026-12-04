@@ -10,7 +10,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-7B5CFF?style=for-the-badge" alt="Windows 10 / 11 x64">
   <img src="https://img.shields.io/badge/SteamVR-required-7B5CFF?style=for-the-badge&logo=steam&logoColor=white" alt="SteamVR required">
-  <img src="https://img.shields.io/badge/UI-English%20%7C%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-7B5CFF?style=for-the-badge" alt="English and Russian UI">
+  <img src="https://img.shields.io/badge/UI-7%20languages-7B5CFF?style=for-the-badge" alt="English, Russian, Japanese, German, French, Spanish and Portuguese UI">
   <img src="https://img.shields.io/badge/status-beta-E0A030?style=for-the-badge" alt="Beta">
 </p>
 
@@ -231,6 +231,8 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 
 > [!IMPORTANT]
 > Movement and feature buttons are **not bound by default**, so they never get in the way of your games.
+
+Updates: the app downloads new versions itself and installs them on the next start (turn this off in **Settings → About**). Version 1.0.7 and older have to be updated by hand once.
 
 **Requirements:** Windows 10/11 x64 and SteamVR. No .NET installation needed.
 
