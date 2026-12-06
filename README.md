@@ -211,7 +211,7 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 <br>
 
 - **Smart binds** — double taps, long presses and AND/OR combos. Besides your own bindings they see the trigger, A/X, B/Y and stick click, and the game keeps getting those buttons.
-- **Driver safety** — the AVERELLE VR driver hooks poses only while the app is running. If SteamVR crashes, the next start is in safe mode, and the home screen tells you what went wrong.
+- **Driver safety** — the AVERELLE VR driver hooks poses only while the app is running. If SteamVR crashes because of the driver, the next start is in safe mode, and the home screen tells you what went wrong.
 - **Computer page** (PC mode) — CPU, memory, graphics card and system info.
 - **Utilities** — keyboard shortcuts, alarm and timer.
 - **Audio extras** — audio mirror and proximity-sensor mute.
