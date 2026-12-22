@@ -19,11 +19,12 @@
     // номер последней версии - из релизов GitHub; не ответил - остаётся тот, что в странице
     var ver = document.querySelector('[data-version]');
     if (ver && window.fetch) {
-      fetch('https://api.github.com/repos/waifuNET/AverelleVR/releases?per_page=1')
+      fetch('https://api.github.com/repos/waifuNET/AverelleVR/releases?per_page=10')
         .then(function (r) { return r.ok ? r.json() : []; })
         .then(function (l) {
-          var m = l[0] && /^v(\d+\.\d+\.\d+)/.exec(l[0].tag_name);
-          if (m) ver.textContent = m[1];
+          // части версии - по одной цифре, поэтому строки сравниваются верно
+          var all = l.map(function (r) { return (/^v(\d\.\d\.\d)-/.exec(r.tag_name) || [])[1]; }).filter(Boolean).sort();
+          if (all.length) ver.textContent = all[all.length - 1];
         })
         .catch(function () {});
     }
