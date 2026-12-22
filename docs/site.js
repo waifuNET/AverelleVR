@@ -16,6 +16,18 @@
       });
     });
 
+    // номер последней версии - из релизов GitHub; не ответил - остаётся тот, что в странице
+    var ver = document.querySelector('[data-version]');
+    if (ver && window.fetch) {
+      fetch('https://api.github.com/repos/waifuNET/AverelleVR/releases?per_page=1')
+        .then(function (r) { return r.ok ? r.json() : []; })
+        .then(function (l) {
+          var m = l[0] && /^v(\d+\.\d+\.\d+)/.exec(l[0].tag_name);
+          if (m) ver.textContent = m[1];
+        })
+        .catch(function () {});
+    }
+
     var viewer = document.getElementById('viewer');
     document.querySelectorAll('a.zoom').forEach(function (a) {
       a.addEventListener('click', function (e) {
