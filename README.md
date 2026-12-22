@@ -80,7 +80,7 @@ The **PC / VR / All** switch in the status bar shows only what you need: PC hide
 Virtual SteamVR trackers for your whole body, estimated from the headset and two controllers. No extra hardware.
 
 - **Choose the trackers** — hips, chest, elbows, knees and feet.
-- **Poses** — standing, steps, sitting on a chair or the floor, lying, kneeling, on all fours and a bed mode. Dancing is a switch you turn on yourself.
+- **Poses** — standing, steps, sitting on a chair or the floor, lying, kneeling, on all fours and a bed mode. Choose from pictures how each sitting and lying position looks. Dancing is a switch you turn on yourself.
 - **Pose presets** — 49 ready poses for a chair, the floor and lying down, from cross-legged and lotus to side sleep, each one also mirrored. Pick them on your wrist, in a round menu in VR or in the app. They can also drive other trackers, such as Standable or real ones (experimental).
 - **Turn with your hands** — while sitting or lying, point both hands to one side and the body turns there.
 - **Own 3D models and icons** in SteamVR for every body part.
