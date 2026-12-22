@@ -81,6 +81,7 @@ Virtual SteamVR trackers for your whole body, estimated from the headset and two
 
 - **Choose the trackers** — hips, chest, elbows, knees and feet.
 - **Poses** — standing, steps, sitting on a chair or the floor, lying, kneeling, on all fours and a bed mode. Dancing is a switch you turn on yourself.
+- **Pose presets** — 49 ready poses for a chair, the floor and lying down, from cross-legged and lotus to side sleep, each one also mirrored. Pick them on your wrist, in a round menu in VR or in the app. They can also drive other trackers, such as Standable or real ones (experimental).
 - **Turn with your hands** — while sitting or lying, point both hands to one side and the body turns there.
 - **Own 3D models and icons** in SteamVR for every body part.
 - **Calibration** — a T-pose, or a wizard with instructions inside VR.
@@ -89,6 +90,7 @@ Virtual SteamVR trackers for your whole body, estimated from the headset and two
 - They keep working when the app is closed.
 
 This is an estimate, not real tracking: legs and hips are guessed from your head and hands.
+Most pose presets are based on poses from [GoGo Loco](https://www.gogoloco.net) by franada.
 
 ### Spring bones and Roffls
 
@@ -157,6 +159,7 @@ Glance at your wrist like at a watch. No button needed.
 - **Performance** — FPS, GPU frame time, reprojection, CPU and memory.
 - **Music** — whatever is playing in Windows, with playback and volume controls.
 - **Quick actions** — customizable tiles for features that don't need their own button, including every Roffl.
+- **Poses** — pose presets for body trackers.
 
 <p align="center">
   <img src="docs/images/wrist.png" alt="Wrist panel settings" width="92%">
@@ -203,6 +206,7 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 
 - **Video** — render resolution, motion smoothing, reprojection, dimming and color.
 - **System** — performance graph, do not disturb and other SteamVR switches.
+- **Spare the GPU** — windows, panels and the wrist update less often when the graphics card is busy.
 - **Statistics** — distance, turns, hand speed and frame stats.
 - **Profiles** — save and restore offsets, bounds, video and audio settings.
 

@@ -259,4 +259,18 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+
+===============================================================================
+GoGo Loco by franada - pose presets / готовые позы
+===============================================================================
+
+Most of the body tracker pose presets are based on poses from GoGo Loco by
+franada (https://www.gogoloco.net). GoGo Loco itself is not included. All rights
+to the original poses belong to their author. AVERELLE VR is not affiliated with
+or endorsed by the author.
+
+Большинство готовых поз трекеров сделаны по позам GoGo Loco автора franada.
+Сам GoGo Loco в программу не входит. Права на исходные позы - у их автора.
+AVERELLE VR с автором не связана.
+
 Слова песен: открытая база https://lrclib.net (запрашиваются во время работы, в программу не входят).
