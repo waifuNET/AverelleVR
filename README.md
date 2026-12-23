@@ -36,7 +36,7 @@
 | <img src="docs/icons/cube.svg" width="18" height="18" alt="" align="top"> **Space** | World rotation, MKS mode, dragging, turning, offsets and gravity |
 | <img src="docs/icons/shield.svg" width="18" height="18" alt="" align="top"> **Bounds** | Play area look, wall warnings, auto turn and cable detangling |
 | <img src="docs/icons/monitor.svg" width="18" height="18" alt="" align="top"> **Overlays** | Desktop windows in VR, the app itself in a VR window and a wrist panel |
-| <img src="docs/icons/gamepad.svg" width="18" height="18" alt="" align="top"> **Controllers** | Smart binds with your own button combos, including the trigger and face buttons |
+| <img src="docs/icons/gamepad.svg" width="18" height="18" alt="" align="top"> **Controllers** | Assign buttons right in the app, and build smart binds with your own combos |
 | <img src="docs/icons/globe.svg" width="18" height="18" alt="" align="top"> **World position** | VRChat coordinates and friends in the same instance, with the [avatar package](#avatar-package) (beta) |
 | <img src="docs/icons/info.svg" width="18" height="18" alt="" align="top"> **VRChat events** | Joins, boops, invites and friend activity from VRChat and VRCX, in the headset and on the desktop |
 | <img src="docs/icons/body.svg" width="18" height="18" alt="" align="top"> **Body trackers** | Full body estimated from your headset and controllers, as an optional separate driver. Spring bones and Roffls for any trackers |
@@ -80,11 +80,11 @@ The **PC / VR / All** switch in the status bar shows only what you need: PC hide
 Virtual SteamVR trackers for your whole body, estimated from the headset and two controllers. No extra hardware.
 
 - **Choose the trackers** — hips, chest, elbows, knees and feet.
-- **Poses** — standing, steps, sitting on a chair or the floor, lying, kneeling, on all fours and a bed mode. Choose from pictures how each sitting and lying position looks. Dancing is a switch you turn on yourself.
+- **Poses** — standing, steps, sitting on a chair or the floor, lying, kneeling, on all fours and a bed mode. Choose from pictures how each sitting and lying position looks, pick the position yourself on the wrist and adjust hips and legs. Dancing is a switch you turn on yourself.
 - **Pose presets** — 49 ready poses for a chair, the floor and lying down, from cross-legged and lotus to side sleep, each one also mirrored. Pick them on your wrist, in a round menu in VR or in the app. They can also drive other trackers, such as Standable or real ones (experimental).
 - **Turn with your hands** — while sitting or lying, point both hands to one side and the body turns there.
 - **Own 3D models and icons** in SteamVR for every body part.
-- **Calibration** — a T-pose, or a wizard with instructions inside VR.
+- **Calibration** — a T-pose, or a wizard with instructions inside VR. The previous calibration can be restored.
 - **Batteries** — charge and state of every device, warnings and a separate VR panel.
 - **Separate driver** — nothing is added to SteamVR until you install it, and you can remove it at any time. Useful if you also have other trackers.
 - They keep working when the app is closed.
@@ -214,6 +214,8 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 <summary><b><img src="docs/icons/puzzle.svg" width="18" height="18" alt="" align="top"> And more</b></summary>
 <br>
 
+- **Assign buttons** — a button for each action, for Touch, Index, Vive, Pico and other controllers, in sync with SteamVR bindings. Buttons can be hidden from the game.
+- **Message in headset** — shows what a button just turned on or off.
 - **Smart binds** — double taps, long presses and AND/OR combos. Besides your own bindings they see the trigger, A/X, B/Y and stick click, and the game keeps getting those buttons.
 - **Driver safety** — the AVERELLE VR driver hooks poses only while the app is running. If SteamVR crashes because of the driver, the next start is in safe mode, and the home screen tells you what went wrong.
 - **Computer page** (PC mode) — CPU, memory, graphics card and system info.
@@ -231,7 +233,7 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 1. Download the latest build from [Releases](https://github.com/waifuNET/AverelleVR/releases) and unpack it.
 2. Run `AverelleVR.exe`. If SteamVR is not running yet, the app waits for it.
 3. Start SteamVR and open **AVERELLE VR** in the dashboard.
-4. Assign the buttons you need in **SteamVR → Controller Bindings**.
+4. Assign the buttons you need in **Settings → Assign buttons**. It stays in sync with SteamVR bindings ([guide with pictures](https://waifunet.github.io/AverelleVR/binds.html)).
 
 > [!IMPORTANT]
 > Movement and feature buttons are **not bound by default**, so they never get in the way of your games.
