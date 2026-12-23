@@ -18,6 +18,7 @@
   <a href="https://waifunet.github.io/AverelleVR/"><b><img src="docs/icons/globe.svg" width="18" height="18" alt="" align="top"> Website</b></a> ·
   <a href="https://waifunet.github.io/AverelleVR/guide.html"><b><img src="docs/icons/layers.svg" width="18" height="18" alt="" align="top"> Guide</b></a> ·
   <a href="https://github.com/waifuNET/AverelleVR/releases"><b><img src="docs/icons/download.svg" width="18" height="18" alt="" align="top"> Download</b></a> ·
+  <a href="https://boosty.to/averelle_vr"><b><img src="docs/icons/heart.svg" width="18" height="18" alt="" align="top"> Support</b></a> ·
   <a href="#-features">Features</a> ·
   <a href="#-quick-start">Quick start</a> ·
   <a href="https://github.com/waifuNET/AverelleVR/issues">Report a problem</a>
@@ -241,6 +242,13 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 Updates: the app downloads new versions itself and installs them on the next start (turn this off in **Settings → About**). Version 1.0.7 and older have to be updated by hand once.
 
 **Requirements:** Windows 10/11 x64 and SteamVR. No .NET installation needed.
+
+---
+
+## <img src="docs/icons/heart.svg" width="26" height="26" alt="" align="top"> Support the project
+
+AVERELLE VR is free. If you like it, you can support development on **[Boosty](https://boosty.to/averelle_vr)**.
+The next goal is a Steam release. New versions are posted there together with GitHub.
 
 ---
 
