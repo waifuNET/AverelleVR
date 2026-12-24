@@ -30,6 +30,14 @@
 
 ---
 
+## AVERELLE Stream for Meta Quest · 0.1.1
+
+**[Download Quest APK](https://github.com/waifuNET/AverelleVR/releases/download/v1.2.0-beta/AverelleStream-0.1.1-Quest.apk)** · [Setup / Инструкция](https://waifunet.github.io/AverelleVR/guide.html#quest) · [Privacy](https://waifunet.github.io/AverelleVR/stream-privacy.html)
+
+Stream your desktop or SteamVR games over Wi-Fi with AVERELLE VR 1.2.0 beta for Windows. Open **Headset → Connection**, select your PC in the headset and compare the pairing codes. The APK is available for manual installation while Meta reviews the app.
+
+Для трансляции рабочего стола и игр SteamVR по Wi-Fi установи AVERELLE VR 1.2.0 beta на ПК и APK на Quest. Открой **Шлем → Подключение**, выбери ПК в шлеме и сверь коды. Пока приложение проходит проверку Meta, APK можно установить вручную.
+
 ## <img src="docs/icons/sparkle.svg" width="26" height="26" alt="" align="top"> Features
 
 | Area | What you get |
