@@ -30,13 +30,25 @@
 
 ---
 
-## AVERELLE Stream for Meta Quest · 0.1.1
+## AVERELLE Stream for Meta Quest · 0.1.3
 
-**[Download Quest APK](https://github.com/waifuNET/AverelleVR/releases/download/v1.2.0-beta/AverelleStream-0.1.1-Quest.apk)** · [Setup / Инструкция](https://waifunet.github.io/AverelleVR/guide.html#quest) · [Privacy](https://waifunet.github.io/AverelleVR/stream-privacy.html)
+**[Download Quest APK](https://github.com/waifuNET/AverelleVR/releases/download/v1.2.1-beta/AverelleStream-0.1.3-Quest.apk)** · [Setup / Инструкция](https://waifunet.github.io/AverelleVR/guide.html#quest) · [Privacy](https://waifunet.github.io/AverelleVR/stream-privacy.html)
 
-Stream your desktop or SteamVR games over Wi-Fi with AVERELLE VR 1.2.0 beta for Windows. Open **Headset → Connection**, select your PC in the headset and compare the pairing codes. The APK is available for manual installation while Meta reviews the app.
+Stream your desktop or SteamVR games over Wi-Fi with AVERELLE VR 1.2.1 beta for Windows. Open **Headset → Connection**, select your PC in the headset and compare the pairing codes. The APK is available for manual installation while Meta reviews the app.
 
-Для трансляции рабочего стола и игр SteamVR по Wi-Fi установи AVERELLE VR 1.2.0 beta на ПК и APK на Quest. Открой **Шлем → Подключение**, выбери ПК в шлеме и сверь коды. Пока приложение проходит проверку Meta, APK можно установить вручную.
+Для трансляции рабочего стола и игр SteamVR по Wi-Fi установи AVERELLE VR 1.2.1 beta на ПК и APK на Quest. Открой **Шлем → Подключение**, выбери ПК в шлеме и сверь коды. Пока приложение проходит проверку Meta, APK можно установить вручную.
+
+The toolbar above each monitor controls size, distance and curvature. Open the keyboard there or press X. The last image stays visible for up to 10 seconds during a video interruption. Desktop input pauses after 350 ms without a new frame.
+
+На панели над монитором можно изменить размер, расстояние и изгиб. Открой клавиатуру с панели или кнопкой X. При остановке видео последний кадр остаётся виден до 10 секунд. Через 350 мс без нового кадра ввод на рабочем столе приостанавливается.
+
+Choose AVERELLE (default) or Steam in Headset → Sound and microphone. If missing, use Install (admin) and approve Windows' prompt. The dedicated instance uses the local signed Steam driver; it leaves other virtual cables untouched.
+
+Выбери AVERELLE (по умолчанию) или Steam в разделе «Шлем → Звук и микрофон». Если устройства нет, нажми «Установить (админ)» и подтверди запрос Windows. Отдельный экземпляр использует локальный подписанный драйвер Steam, не затрагивая другие виртуальные кабели.
+
+Switching between controllers and hand tracking no longer carries an earlier menu press into the new source. Optical hands use the headset hand mesh in SteamVR's shell, Home and dashboard; games retain their own representation.
+
+При переходе между контроллерами и трекингом рук старое нажатие меню больше не переносится. В оболочке SteamVR, Home и панели отображается модель рук шлема, а игры сохраняют собственное представление.
 
 ## <img src="docs/icons/sparkle.svg" width="26" height="26" alt="" align="top"> Features
 
