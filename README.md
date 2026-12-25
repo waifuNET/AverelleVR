@@ -32,11 +32,11 @@
 
 ## AVERELLE Stream for Meta Quest · 0.1.3
 
-**[Download Quest APK](https://github.com/waifuNET/AverelleVR/releases/download/v1.2.1-beta/AverelleStream-0.1.3-Quest.apk)** · [Setup / Инструкция](https://waifunet.github.io/AverelleVR/guide.html#quest) · [Privacy](https://waifunet.github.io/AverelleVR/stream-privacy.html)
+**[Download Quest APK](https://github.com/waifuNET/AverelleVR/releases/download/v1.2.2-beta/AverelleStream-0.1.3-Quest.apk)** · [Setup / Инструкция](https://waifunet.github.io/AverelleVR/guide.html#quest) · [Privacy](https://waifunet.github.io/AverelleVR/stream-privacy.html)
 
-Stream your desktop or SteamVR games over Wi-Fi with AVERELLE VR 1.2.1 beta for Windows. Open **Headset → Connection**, select your PC in the headset and compare the pairing codes. The APK is available for manual installation while Meta reviews the app.
+Stream your desktop or SteamVR games over Wi-Fi with AVERELLE VR 1.2.2 beta for Windows. Open **Headset → Connection**, select your PC in the headset and compare the pairing codes. The APK is available for manual installation while Meta reviews the app.
 
-Для трансляции рабочего стола и игр SteamVR по Wi-Fi установи AVERELLE VR 1.2.1 beta на ПК и APK на Quest. Открой **Шлем → Подключение**, выбери ПК в шлеме и сверь коды. Пока приложение проходит проверку Meta, APK можно установить вручную.
+Для трансляции рабочего стола и игр SteamVR по Wi-Fi установи AVERELLE VR 1.2.2 beta на ПК и APK на Quest. Открой **Шлем → Подключение**, выбери ПК в шлеме и сверь коды. Пока приложение проходит проверку Meta, APK можно установить вручную.
 
 The toolbar above each monitor controls size, distance and curvature. Open the keyboard there or press X. The last image stays visible for up to 10 seconds during a video interruption. Desktop input pauses after 350 ms without a new frame.
 
@@ -79,6 +79,7 @@ The **PC / VR / All** switch in the status bar shows only what you need: PC hide
 
 - **World rotation** — grab the world and turn it with your hand: around one axis or freely, even upside down.
 - **MKS mode** — zero-gravity movement. Hold the grips and push off with your hands. It is always off when you come back: you turn it on yourself.
+- MKS improves smoothness during high-speed flight. Turn Smooth movement on for smoother motion in full 6DOF mode, or off for direct movement. Body tracking also uses synchronized poses. No headset update is required. / В MKS улучшена плавность полёта на высокой скорости. Включи «Плавный сдвиг» для более плавного движения в режиме 6DOF или отключи его для прямого перемещения. Позы для трекинга тела тоже синхронизированы. Обновлять APK не нужно.
 - **Dragging and turning** — pull yourself around, optionally twisting the controller to turn the world; snap, smooth and hand-driven turns.
 - **Offsets and gravity** — adjust height and floor, fall, or throw yourself.
 - **6DOF through SteamVR** — tilt without a driver when your SteamVR supports it. An optional AVERELLE VR driver is the fallback.
