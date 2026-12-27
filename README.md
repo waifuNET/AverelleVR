@@ -24,6 +24,10 @@
   <a href="https://github.com/waifuNET/AverelleVR/issues">Report a problem</a>
 </p>
 
+> [!IMPORTANT]
+> **1.2.4 beta MKS hotfix:** Update from 1.2.3 if horizontal flight stops with Walls enabled. Virtual wall collision remains experimental and can fail.
+> **Исправление MKS 1.2.4 beta:** обновитесь с 1.2.3, если при включённых стенах блокируется горизонтальный полёт. Защита виртуальных стен пока экспериментальная и может пропускать.
+
 <p align="center">
   <img src="docs/images/home.png" alt="AVERELLE VR home screen" width="92%">
 </p>
@@ -32,11 +36,11 @@
 
 ## AVERELLE Stream for Meta Quest · 0.1.4
 
-**[Download Quest APK](https://github.com/waifuNET/AverelleVR/releases/download/v1.2.3-beta/AverelleStream-0.1.4-Quest.apk)** · [Setup / Инструкция](https://waifunet.github.io/AverelleVR/guide.html#quest) · [Privacy](https://waifunet.github.io/AverelleVR/stream-privacy.html)
+**[Download Quest APK](https://github.com/waifuNET/AverelleVR/releases/download/v1.2.4-beta/AverelleStream-0.1.4-Quest.apk)** · [Setup / Инструкция](https://waifunet.github.io/AverelleVR/guide.html#quest) · [Privacy](https://waifunet.github.io/AverelleVR/stream-privacy.html)
 
-Stream your desktop or SteamVR games over Wi-Fi with AVERELLE VR 1.2.3 beta for Windows. Open **Headset → Connection**, select your PC in the headset and compare the pairing codes. The APK is available for manual installation while Meta reviews the app.
+Stream your desktop or SteamVR games over Wi-Fi with AVERELLE VR 1.2.4 beta for Windows. Open **Headset → Connection**, select your PC in the headset and compare the pairing codes. The APK is available for manual installation while Meta reviews the app.
 
-Для трансляции рабочего стола и игр SteamVR по Wi-Fi установи AVERELLE VR 1.2.3 beta на ПК и APK на Quest. Открой **Шлем → Подключение**, выбери ПК в шлеме и сверь коды. Пока приложение проходит проверку Meta, APK можно установить вручную.
+Для трансляции рабочего стола и игр SteamVR по Wi-Fi установи AVERELLE VR 1.2.4 beta на ПК и APK на Quest. Открой **Шлем → Подключение**, выбери ПК в шлеме и сверь коды. Пока приложение проходит проверку Meta, APK можно установить вручную.
 
 In Stream 0.1.4 with the matching PC build, open **Media** to browse Pictures and Videos, preview folders and play photos or videos. Choose a cinema screen or a 180° or 360° panorama.
 
@@ -157,7 +161,7 @@ What you get:
 - **Friends** (full package) — optional labels above friends in the same instance (off by default). VRChat friends who also use AVERELLE VR are found through [VRCX](https://github.com/vrcx-team/VRCX) by themselves; anyone else can be added with a one-time code or a request directly from Friends or Add for a player in your instance. A saved but unconfirmed friend can be invited again. You can block players.
 - **Friend's body and grab** (experimental) — friends nearby appear as tracker models in SteamVR. Grab a friend with the grip and throw them, if they allow it. In MKS mode they keep moving by inertia. Otherwise gravity brings them down even when global gravity is off. The receiving player controls throw strength independently of Space Drag. Losing controller tracking cancels the grab without throwing. Not tested with two people yet.
 - **Test marker** — stays at one spot in the world, so you can check the label alone.
-- **Through walls** — experimental, not tested in game yet: limits AVERELLE VR movement at walls, floors and ceilings. If the avatar stops, horizontal app movement can get at most 12 cm ahead while waiting for position updates. This can limit speed when updates are delayed. If a wall reading arrives late, it can undo up to 20 cm of recent movement toward the wall.
+- **Through walls** — experimental; in-game testing shows virtual walls can still be passed through. Intended to limit AVERELLE VR movement at walls, floors and ceilings. Near a measured wall, the app can limit movement toward the wall to allow for delayed avatar position updates; a stationary avatar root alone no longer blocks free flight or movement parallel to a wall. If a wall reading arrives late, it can undo up to 20 cm of recent movement toward the wall.
 
 > [!NOTE]
 > Friends is off by default. While it is on, the AVERELLE VR server receives your world position and sees your IP address. The VRCX friend list is read on your PC only (read-only, VRCX logins are never touched); the server gets only hashed pair tags. Your VRChat name and ID go to other AVERELLE VR players in your instance in encrypted form. Positions are passed only to friends in the same instance. The connection is encrypted (not end-to-end), and positions are not saved to disk.
