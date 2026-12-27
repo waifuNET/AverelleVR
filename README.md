@@ -30,13 +30,17 @@
 
 ---
 
-## AVERELLE Stream for Meta Quest · 0.1.3
+## AVERELLE Stream for Meta Quest · 0.1.4
 
-**[Download Quest APK](https://github.com/waifuNET/AverelleVR/releases/download/v1.2.2-beta/AverelleStream-0.1.3-Quest.apk)** · [Setup / Инструкция](https://waifunet.github.io/AverelleVR/guide.html#quest) · [Privacy](https://waifunet.github.io/AverelleVR/stream-privacy.html)
+**[Download Quest APK](https://github.com/waifuNET/AverelleVR/releases/download/v1.2.3-beta/AverelleStream-0.1.4-Quest.apk)** · [Setup / Инструкция](https://waifunet.github.io/AverelleVR/guide.html#quest) · [Privacy](https://waifunet.github.io/AverelleVR/stream-privacy.html)
 
-Stream your desktop or SteamVR games over Wi-Fi with AVERELLE VR 1.2.2 beta for Windows. Open **Headset → Connection**, select your PC in the headset and compare the pairing codes. The APK is available for manual installation while Meta reviews the app.
+Stream your desktop or SteamVR games over Wi-Fi with AVERELLE VR 1.2.3 beta for Windows. Open **Headset → Connection**, select your PC in the headset and compare the pairing codes. The APK is available for manual installation while Meta reviews the app.
 
-Для трансляции рабочего стола и игр SteamVR по Wi-Fi установи AVERELLE VR 1.2.2 beta на ПК и APK на Quest. Открой **Шлем → Подключение**, выбери ПК в шлеме и сверь коды. Пока приложение проходит проверку Meta, APK можно установить вручную.
+Для трансляции рабочего стола и игр SteamVR по Wi-Fi установи AVERELLE VR 1.2.3 beta на ПК и APK на Quest. Открой **Шлем → Подключение**, выбери ПК в шлеме и сверь коды. Пока приложение проходит проверку Meta, APK можно установить вручную.
+
+In Stream 0.1.4 with the matching PC build, open **Media** to browse Pictures and Videos, preview folders and play photos or videos. Choose a cinema screen or a 180° or 360° panorama.
+
+В Stream 0.1.4 с обновлённой программой на ПК открой **Медиа**. Вкладка показывает «Изображения» и «Видео», миниатюры папок и файлов. Смотри фото и видео на большом экране или в режиме панорамы 180° и 360°.
 
 The toolbar above each monitor controls size, distance and curvature. Open the keyboard there or press X. The last image stays visible for up to 10 seconds during a video interruption. Desktop input pauses after 350 ms without a new frame.
 
@@ -81,7 +85,7 @@ The **PC / VR / All** switch in the status bar shows only what you need: PC hide
 - **MKS mode** — zero-gravity movement. Hold the grips and push off with your hands. It is always off when you come back: you turn it on yourself.
 - MKS improves smoothness during high-speed flight. Turn Smooth movement on for smoother motion in full 6DOF mode, or off for direct movement. Body tracking also uses synchronized poses. No headset update is required. / В MKS улучшена плавность полёта на высокой скорости. Включи «Плавный сдвиг» для более плавного движения в режиме 6DOF или отключи его для прямого перемещения. Позы для трекинга тела тоже синхронизированы. Обновлять APK не нужно.
 - **Dragging and turning** — pull yourself around, optionally twisting the controller to turn the world; snap, smooth and hand-driven turns.
-- **Offsets and gravity** — adjust height and floor, fall, or throw yourself.
+- **Offsets and gravity** — adjust height and floor, fall, or throw yourself. The height toggle remembers how far you actually moved if a ceiling or floor blocked part of the change.
 - **6DOF through SteamVR** — tilt without a driver when your SteamVR supports it. An optional AVERELLE VR driver is the fallback.
 
 <table>
@@ -99,14 +103,15 @@ The **PC / VR / All** switch in the status bar shows only what you need: PC hide
 
 ## <img src="docs/icons/body.svg" width="26" height="26" alt="" align="top"> Body trackers
 
-Virtual SteamVR trackers for your whole body, estimated from the headset and two controllers. No extra hardware.
+Virtual SteamVR trackers for your whole body, estimated from the headset and two controllers. No extra hardware. If the headset loses tracking, virtual trackers stay connected and report their poses as unavailable until tracking returns. Steps get longer as you speed up. Side steps and backward steps stay shorter, and the pelvis lowers as the foot lands. When you lean sideways, the nearer foot can take a short step. Repeated weight shifts in a wide stance should keep the feet planted rather than trigger repeated walking steps. Bending lowers the loaded knee, and rising lets the other foot follow if you keep moving sideways. The next side step covers more ground, with fewer small corrections. With floor collision enabled, the driver checks both the toe and the heel as each foot lands. When you walk forward, the heel rises before the toes leave the floor. The next step follows the turn of your hips. When you reach diagonally while lowering your body, the leading foot can move first and the other follows as your weight shifts. Running allows both feet to leave the ground briefly. Higher jumps bend the knees more, and the legs extend for landing. A brief deep squat with your weight forward keeps your feet planted. If you stay low, the driver can still switch to sitting on the floor.
 
 - **Choose the trackers** — hips, chest, elbows, knees and feet.
 - **Poses** — standing, steps, sitting on a chair or the floor, lying, kneeling, on all fours and a bed mode. Choose from pictures how each sitting and lying position looks, pick the position yourself on the wrist and adjust hips and legs. Dancing is a switch you turn on yourself.
+- **owoTrack** supports up to eight iPhones or Android phones. Open Trackers > owoTrack, connect each phone to the displayed PC address on UDP 6969, then choose its IP for a body part. Auto restores virtual tracking. Optional hip sway estimates short side movements from acceleration while standing.
 - **Pose presets** — 49 ready poses for a chair, the floor and lying down, from cross-legged and lotus to side sleep, each one also mirrored. Pick them on your wrist, in a round menu in VR or in the app. They can also drive other trackers, such as Standable or real ones (experimental).
 - **Turn with your hands** — while sitting or lying, point both hands to one side and the body turns there.
 - **Own 3D models and icons** in SteamVR for every body part.
-- **Calibration** — a T-pose, or a wizard with instructions inside VR. The previous calibration can be restored.
+- **Calibration** — a T-pose, or a wizard with instructions inside VR. The previous calibration can be restored. For automatic calibration, stand still with your arms out at shoulder height. Hold until the signal, then lower both hands. If a controller loses tracking for a quarter of a second during calibration, the previous measurements are kept.
 - **Batteries** — charge and state of every device, warnings and a separate VR panel.
 - **Separate driver** — nothing is added to SteamVR until you install it, and you can remove it at any time. Useful if you also have other trackers.
 - They keep working when the app is closed.
@@ -149,10 +154,10 @@ Work with any trackers: AVERELLE VR ones, other full-body apps and real trackers
 What you get:
 
 - **Coordinates** — your position in the VRChat world, on the PC and on a VR panel. The world scale is measured automatically while you stand.
-- **Friends** (full package) — a label above friends in the same instance. VRChat friends who also use AVERELLE VR are found through [VRCX](https://github.com/vrcx-team/VRCX) by themselves; anyone else can be added with a one-time code or a request to a player in your instance. You can block players.
-- **Friend's body and grab** (experimental) — friends nearby appear as tracker models in SteamVR. Grab a friend with the grip and throw them, if they allow it. Not tested with two people yet.
+- **Friends** (full package) — optional labels above friends in the same instance (off by default). VRChat friends who also use AVERELLE VR are found through [VRCX](https://github.com/vrcx-team/VRCX) by themselves; anyone else can be added with a one-time code or a request directly from Friends or Add for a player in your instance. A saved but unconfirmed friend can be invited again. You can block players.
+- **Friend's body and grab** (experimental) — friends nearby appear as tracker models in SteamVR. Grab a friend with the grip and throw them, if they allow it. In MKS mode they keep moving by inertia. Otherwise gravity brings them down even when global gravity is off. The receiving player controls throw strength independently of Space Drag. Losing controller tracking cancels the grab without throwing. Not tested with two people yet.
 - **Test marker** — stays at one spot in the world, so you can check the label alone.
-- **Through walls** — experimental, not tested in game yet: meant to stop AVERELLE VR movement at walls, floor and ceiling.
+- **Through walls** — experimental, not tested in game yet: limits AVERELLE VR movement at walls, floors and ceilings. If the avatar stops, horizontal app movement can get at most 12 cm ahead while waiting for position updates. This can limit speed when updates are delayed. If a wall reading arrives late, it can undo up to 20 cm of recent movement toward the wall.
 
 > [!NOTE]
 > Friends is off by default. While it is on, the AVERELLE VR server receives your world position and sees your IP address. The VRCX friend list is read on your PC only (read-only, VRCX logins are never touched); the server gets only hashed pair tags. Your VRChat name and ID go to other AVERELLE VR players in your instance in encrypted form. Positions are passed only to friends in the same instance. The connection is encrypted (not end-to-end), and positions are not saved to disk.
@@ -193,7 +198,7 @@ Glance at your wrist like at a watch. No button needed.
 
 - Put any **monitor or app window** into your headset.
 - Leave it in the room or the game world, make it follow you, or pin it to a hand or your view.
-- Use the laser as a **mouse**, scroll with the stick and type with the SteamVR **keyboard**. Windows work with the SteamVR menu open too.
+- Use the laser as a **mouse**, scroll with the stick and type with the SteamVR **keyboard**. When you share a single app window, typing pauses if another window takes focus. Click the original window to resume. Windows work with the SteamVR menu open too.
 - Put **AVERELLE VR itself** into a VR window and press its buttons with the laser or a touch, without taking the headset off.
 - Adjust size, opacity, brightness, curvature and frame rate.
 
@@ -242,7 +247,7 @@ Play sounds for yourself and for others — from the desktop, with hotkeys, or f
 - **Driver safety** — the AVERELLE VR driver hooks poses only while the app is running. If SteamVR crashes because of the driver, the next start is in safe mode, and the home screen tells you what went wrong.
 - **Computer page** (PC mode) — CPU, memory, graphics card and system info.
 - **Utilities** — keyboard shortcuts, alarm and timer.
-- **Audio extras** — audio mirror and proximity-sensor mute.
+- **Audio extras** — audio mirror and proximity-sensor mute. Once the headset removal delay expires, push-to-talk stays disabled until you put the headset back on or turn off proximity mute.
 - **Fake lag** — makes hands and trackers jerk like on a bad ping (needs the driver). It pauses while the SteamVR dashboard is open, so menus stay easy to use.
 - **OSC links** — avatar parameters, incoming data and forwarding to other devices.
 
