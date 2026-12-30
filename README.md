@@ -25,8 +25,8 @@
 </p>
 
 > [!IMPORTANT]
-> **1.2.4 beta MKS hotfix:** Update from 1.2.3 if horizontal flight stops with Walls enabled. Virtual wall collision remains experimental and can fail.
-> **Исправление MKS 1.2.4 beta:** обновитесь с 1.2.3, если при включённых стенах блокируется горизонтальный полёт. Защита виртуальных стен пока экспериментальная и может пропускать.
+> **1.2.5 beta** improves friend tracking after reconnecting, throws and experimental wall handling.
+> **1.2.5 beta** улучшает отображение друзей после переподключения, броски и экспериментальную защиту стен.
 
 <p align="center">
   <img src="docs/images/home.png" alt="AVERELLE VR home screen" width="92%">
@@ -34,17 +34,21 @@
 
 ---
 
-## AVERELLE Stream for Meta Quest · 0.1.4
+## AVERELLE Stream for Meta Quest · 0.1.5
 
-**[Download Quest APK](https://github.com/waifuNET/AverelleVR/releases/download/v1.2.4-beta/AverelleStream-0.1.4-Quest.apk)** · [Setup / Инструкция](https://waifunet.github.io/AverelleVR/guide.html#quest) · [Privacy](https://waifunet.github.io/AverelleVR/stream-privacy.html)
+**[Download Quest APK](https://github.com/waifuNET/AverelleVR/releases/download/v1.2.5-beta/AverelleStream-0.1.5-Quest.apk)** · [Setup / Инструкция](https://waifunet.github.io/AverelleVR/guide.html#quest) · [Privacy](https://waifunet.github.io/AverelleVR/stream-privacy.html)
 
-Stream your desktop or SteamVR games over Wi-Fi with AVERELLE VR 1.2.4 beta for Windows. Open **Headset → Connection**, select your PC in the headset and compare the pairing codes. The APK is available for manual installation while Meta reviews the app.
+In Stream 0.1.5, choose Draw offline to make pixel art without a PC or Wi-Fi. PC setup shows how to get the free Windows app. EN/RU offers Auto, English and Russian. Auto uses Russian on Russian headsets and English otherwise.
 
-Для трансляции рабочего стола и игр SteamVR по Wi-Fi установи AVERELLE VR 1.2.4 beta на ПК и APK на Quest. Открой **Шлем → Подключение**, выбери ПК в шлеме и сверь коды. Пока приложение проходит проверку Meta, APK можно установить вручную.
+В Stream 0.1.5 нажми «Рисовать без ПК», чтобы рисовать без компьютера и Wi-Fi. В разделе «Как подключить ПК» есть ссылка на бесплатное приложение для Windows. Кнопка EN/RU позволяет выбрать язык. В режиме «Авто» для русской локали шлема включается русский, для остальных — английский.
 
-In Stream 0.1.4 with the matching PC build, open **Media** to browse Pictures and Videos, preview folders and play photos or videos. Choose a cinema screen or a 180° or 360° panorama.
+Stream your desktop or SteamVR games over Wi-Fi with AVERELLE VR 1.2.5 beta for Windows. Open **Headset → Connection**, select your PC in the headset and compare the pairing codes. The APK is available for manual installation while Meta reviews the app.
 
-В Stream 0.1.4 с обновлённой программой на ПК открой **Медиа**. Вкладка показывает «Изображения» и «Видео», миниатюры папок и файлов. Смотри фото и видео на большом экране или в режиме панорамы 180° и 360°.
+Для трансляции рабочего стола и игр SteamVR по Wi-Fi установи AVERELLE VR 1.2.5 beta на ПК и APK на Quest. Открой **Шлем → Подключение**, выбери ПК в шлеме и сверь коды. Пока приложение проходит проверку Meta, APK можно установить вручную.
+
+Stream 0.1.5 includes Draw offline and a PC setup guide on the connection screen. In Stream 0.1.5 with the matching PC build, open **Media** to browse Pictures and Videos, preview folders and play photos or videos. Choose a cinema screen or a 180° or 360° panorama.
+
+На экране подключения Stream 0.1.5 доступны «Рисовать без ПК» и «Как подключить ПК». В Stream 0.1.5 с обновлённой программой на ПК открой **Медиа**. Вкладка показывает «Изображения» и «Видео», миниатюры папок и файлов. Смотри фото и видео на большом экране или в режиме панорамы 180° и 360°.
 
 The toolbar above each monitor controls size, distance and curvature. Open the keyboard there or press X. The last image stays visible for up to 10 seconds during a video interruption. Desktop input pauses after 350 ms without a new frame.
 
@@ -70,6 +74,7 @@ Switching between controllers and hand tracking no longer carries an earlier men
 | <img src="docs/icons/info.svg" width="18" height="18" alt="" align="top"> **VRChat events** | Joins, boops, invites and friend activity from VRChat and VRCX, in the headset and on the desktop |
 | <img src="docs/icons/body.svg" width="18" height="18" alt="" align="top"> **Body trackers** | Full body estimated from your headset and controllers, as an optional separate driver. Spring bones and Roffls for any trackers |
 | <img src="docs/icons/speaker.svg" width="18" height="18" alt="" align="top"> **Audio** | Mic control, push-to-talk, media keys and device switching |
+| **MMD** (debug) | Preview VMD dance parts and play one through AVERELLE VR body trackers |
 | <img src="docs/icons/music.svg" width="18" height="18" alt="" align="top"> **Soundpad** | Sounds and app audio into your mic, with a VR panel |
 | <img src="docs/icons/osc.svg" width="18" height="18" alt="" align="top"> **OSC** | VRChat chatbox with music, lyrics, heart rate and PC stats |
 | <img src="docs/icons/headset.svg" width="18" height="18" alt="" align="top"> **SteamVR** | Video and system settings, statistics and profiles |
@@ -159,9 +164,10 @@ What you get:
 
 - **Coordinates** — your position in the VRChat world, on the PC and on a VR panel. The world scale is measured automatically while you stand.
 - **Friends** (full package) — optional labels above friends in the same instance (off by default). VRChat friends who also use AVERELLE VR are found through [VRCX](https://github.com/vrcx-team/VRCX) by themselves; anyone else can be added with a one-time code or a request directly from Friends or Add for a player in your instance. A saved but unconfirmed friend can be invited again. You can block players.
-- **Friend's body and grab** (experimental) — friends nearby appear as tracker models in SteamVR. Grab a friend with the grip and throw them, if they allow it. In MKS mode they keep moving by inertia. Otherwise gravity brings them down even when global gravity is off. The receiving player controls throw strength independently of Space Drag. Losing controller tracking cancels the grab without throwing. Not tested with two people yet.
+- **Friend's body and grab** (experimental) — nearby mutual friends appear as SteamVR overlays without adding tracked devices. Both players need full Position and Friends enabled. Check Friends for pairing, distance and pose status. Grab a friend with the grip and throw them, if they allow it. In MKS mode they keep moving by inertia. Otherwise gravity brings them down even when global gravity is off. The receiving player controls throw strength independently of Space Drag. Losing controller tracking cancels the grab without throwing. Not tested with two people yet.
 - **Test marker** — stays at one spot in the world, so you can check the label alone.
-- **Through walls** — experimental; in-game testing shows virtual walls can still be passed through. Intended to limit AVERELLE VR movement at walls, floors and ceilings. Near a measured wall, the app can limit movement toward the wall to allow for delayed avatar position updates; a stationary avatar root alone no longer blocks free flight or movement parallel to a wall. If a wall reading arrives late, it can undo up to 20 cm of recent movement toward the wall.
+- **Through walls** — experimental. With Walls enabled, MKS and Drive limit horizontal movement when the avatar center stops. To leave a wall, move away or slide along it. In MKS, a reverse stroke works even before the next avatar position update. A short delay in avatar coordinates can limit a step without cancelling momentum. Longer gaps can still interrupt flight. The center check pauses in stations and while seated.
+- **Сквозь стены** — экспериментальная функция. При включённой защите стен MKS и Drive ограничивают горизонтальное движение, когда центр аватара останавливается. Чтобы выйти из упора, двигайтесь назад или вдоль стены. В MKS можно сделать обратный взмах, пока координаты аватара ещё не обновились. При краткой задержке координат шаг может уменьшиться с сохранением инерции. Если данные долго не поступают, полёт может прерваться. На станциях и в положении сидя проверка центра отключается.
 
 > [!NOTE]
 > Friends is off by default. While it is on, the AVERELLE VR server receives your world position and sees your IP address. The VRCX friend list is read on your PC only (read-only, VRCX logins are never touched); the server gets only hashed pair tags. Your VRChat name and ID go to other AVERELLE VR players in your instance in encrypted form. Positions are passed only to friends in the same instance. The connection is encrypted (not end-to-end), and positions are not saved to disk.
@@ -207,6 +213,12 @@ Glance at your wrist like at a watch. No button needed.
 - Adjust size, opacity, brightness, curvature and frame rate.
 
 ---
+
+## MMD dance player
+
+Нажмите «Настройки» десять раз подряд, чтобы открыть экспериментальную вкладку «Функции → MMD». Ещё десять нажатий скроют её.
+
+Press **Settings** ten times to reveal the experimental MMD tab. Repeat to hide it. Under Functions → MMD, drop VMD files or a folder and select one dancer. In 3D preview, drag to orbit around the animated mannequin, scroll to zoom, or pause and scrub to inspect the shoulders and feet. Preview works without SteamVR. For playback, enable the AVERELLE VR waist and foot trackers and calibrate full-body tracking in your game. The 3D preview targets 60 FPS. **Follow MMD camera** is on by default and adds the dancer’s head movement to your own. Disable both camera modes for physical tracking only. In AVERELLE Streaming, enable **Live view stabilization**, press Play and close the SteamVR dashboard. The streamer corrects each new stereo frame for MMD head motion while retaining real head tracking. Opening the dashboard stops playback. Games must support the relevant SteamVR trackers. The correction is approximate for nearby objects and can leave dark edges.
 
 ## <img src="docs/icons/music.svg" width="26" height="26" alt="" align="top"> Soundpad
 
